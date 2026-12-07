@@ -28,10 +28,7 @@
         "autor": "Oğuzhan Çoban",
         "url": "https://www.pexels.com/photo/boy-in-warm-clothing-in-yard-4173573/"
       },
-      "overrides": {
-        "fotoX": 50,
-        "fotoY": 13.7
-      }
+      "overrides": {}
     },
     {
       "tipo": "contenido",
@@ -51,9 +48,8 @@
       "bajada": "Salen al recalentarse, no en pleno frío.",
       "cuerpo": "Aparecen a los pocos minutos de volver al calor, no mientras está afuera. Son ronchas rosadas que pican y se van solas en menos de una hora. Las ves en cara y manos después del aire helado, o alrededor de la boca tras una paleta.",
       "visual": {
-        "clase": "icono",
-        "slug": "popsicle",
-        "iconoSugerido": "popsicle"
+        "clase": "foto",
+        "src": "/media/pendiente.jpg"
       },
       "fuente": "StatPearls"
     },
