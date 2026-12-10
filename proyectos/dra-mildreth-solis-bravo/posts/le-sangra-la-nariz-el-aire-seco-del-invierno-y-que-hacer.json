@@ -1,0 +1,102 @@
+{
+  "slug": "le-sangra-la-nariz-el-aire-seco-del-invierno-y-que-hacer",
+  "tema": "Sangrado de nariz en niños por aire seco de invierno: qué hacer y qué no",
+  "creado": "2026-12-18",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Le sangra la nariz y casi siempre es el calentador ❄️\n\nSon las siete de la mañana, ves la mancha en la almohada y se te va el alma a los pies. O te marcan de la escuela a media junta. El sangrado de nariz en niños se dispara en invierno: el frío de Durango seca el aire, el calentador lo seca todavía más, y la nariz —que por dentro es puro vasito delgado pegado a la superficie— se agrieta y sangra. Da muchísima impresión y casi nunca es grave.\n\n😴 Amaneció sangre en la almohada: pasa de noche porque son las horas que respira aire seco seguidas, sin moverse. No significa que algo ande mal por dentro.\n\n❄️ Por qué en invierno: la mayoría de los sangrados sale de la parte de adelante del tabique, donde los vasos están casi en la superficie. Ahí se reseca, se agrieta y sangra (KidsHealth).\n\n❌ \"Échale la cabeza para atrás\": es lo que nos enseñaron y es justo lo que no conviene. La sangre se va por la garganta, se la traga y puede terminar vomitando. Además no ves si ya paró. Sentado e inclinado hacia adelante (Mayo Clinic).\n\n⏱️ Diez minutos sin soltar: pellizca la parte blanda, abajo del hueso. Si sueltas a los dos minutos para revisar, el coágulo se rompe y el reloj vuelve a cero (Cleveland Clinic).\n\n✔️ Para que no se repita: suero fisiológico en cada fosa, humedad en el cuarto (un humidificador o bajarle al calentador por las noches) y uñas cortas, porque la nariz reseca da comezón y la mano va sola.\n\n💙 Si alguna vez le echaste la cabeza para atrás y le metiste algodón, no hiciste nada terrible: eso es lo que nos enseñaron a todas. Hoy ya tienes la versión corregida. Y ver sangre en la cara de tu hijo asusta aunque seas la mamá más tranquila del mundo. No estás sola en eso.\n\n🔖 Guárdalo ahora, no después. Un sangrado de nariz pasa a las 2 de la mañana, en el coche o a media fiesta, y en ese momento nadie se pone a buscar en Google con una mano ocupada y la otra en la nariz del niño. Guardado, abres la lámina 6 y haces los pasos en orden. Mándaselo también a quien lo cuida cuando tú no estás: la abuela, el papá, la niñera, la maestra. La mitad del trabajo es que todos hagan lo mismo. Y repasa la última lámina: ahí está cuándo sí conviene una valoración —más de 20 minutos, después de un golpe fuerte, muy seguido, o en menor de 2 años.\n\n💬 ¿A ti qué te enseñaron en tu casa: la cabeza para atrás, el algodón o la llave fría en la espalda? Cuéntame cuál te tocó.\n\n📲 ¿Le sangra varias veces por semana o siempre la misma fosa? Eso sí conviene revisarlo con calma. Agenda tu consulta en Durango por Doctoralia, con el enlace en la biografía, o escríbeme por WhatsApp.",
+  "pilar": "temporada invernal",
+  "objetivo": "guardar",
+  "nota": "6 láminas. Calentadores y aire seco de Durango resecan la nariz y la hacen sangrar. Primeros auxilios: sentado e inclinado hacia ADELANTE, presionar la parte blanda de la nariz 10 minutos sin soltar. El mito a romper: echar la cabeza hacia atrás (traga la sangre y puede vomitar). Prevención: suero fisiológico, humidificador, uñas cortas. Cuándo acudir: sangra más de 20 minutos, después de un golpe fuerte, es muy frecuente o es menor de 2 años.",
+  "hashtags": [
+    "#Epistaxis",
+    "#InviernoConNiños",
+    "#PediatríaParaMamás",
+    "#PrimerosAuxiliosEnCasa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Le sangra* **la nariz**",
+      "pregunta": "Casi siempre es el calentador",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/le-sangra-la-nariz-el-aire-seco-del-invierno-y-que-hacer/pexels-4870056.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Leeloo The First",
+        "url": "https://www.pexels.com/photo/woman-in-gray-long-sleeve-shirt-sitting-on-a-couch-4870056/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Amaneció sangre* **en la almohada\"**",
+      "bajada": "No hiciste nada mal: nadie te lo explicó.",
+      "cuerpo": "Ves la mancha y se te va el alma a los pies. O te habla la maestra a media mañana. Y como nadie te enseñó qué hacer, le echaste la cabeza para atrás y le metiste algodón. Todas hemos hecho exactamente eso. Tu hijo está bien. Vamos con la versión corregida.",
+      "visual": {
+        "clase": "icono",
+        "slug": "small-bed-with-pillow",
+        "iconoSugerido": "pillow"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Por qué pasa* **en invierno**",
+      "bajada": "No es debilidad. Es la nariz reseca.",
+      "cuerpo": "Dentro de la nariz hay vasos muy delgaditos, pegados a la superficie. El frío de Durango seca el aire y el calentador lo seca todavía más. Esa mucosa se agrieta y sangra. La mayoría de los sangrados salen de la parte de adelante del tabique: dan muchísima impresión y casi nunca son graves.",
+      "visual": {
+        "clase": "icono",
+        "slug": "electric-space-heater",
+        "iconoSugerido": "electric space heater"
+      },
+      "fuente": "KidsHealth · Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Échale la cabeza* **para atrás\"**",
+      "bajada": "Sentado e inclinado hacia adelante. Siempre.",
+      "cuerpo": "Es lo que nos enseñaron y es justo lo que no conviene. Con la cabeza atrás la sangre no se detiene: se va por la garganta, se la traga y el estómago la rechaza. Por eso a veces acaban vomitando. Además no puedes ver si ya paró o sigue.",
+      "visual": {
+        "clase": "icono",
+        "slug": "tissue-box",
+        "iconoSugerido": "tissue box"
+      },
+      "fuente": "Mayo Clinic · Cleveland Clinic"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Soltar para ver* **reinicia todo**",
+      "bajada": "Diez minutos de reloj, sin revisar.",
+      "cuerpo": "La presión sirve porque el coágulo necesita tiempo quieto. Si sueltas a los dos minutos para checar, el coágulo se rompe y el reloj vuelve a cero. Por eso parece que no para. Casi nunca es un sangrado rebelde: es presión interrumpida. Pon el cronómetro del celular y no lo sueltes.",
+      "visual": {
+        "clase": "icono",
+        "slug": "kitchen-timer",
+        "iconoSugerido": "kitchen timer"
+      },
+      "fuente": "Cleveland Clinic"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué hacer **y qué cambiar**",
+      "puntos": [
+        "→ **Siéntalo, no lo acuestes** — cabeza ligeramente hacia adelante, nunca hacia atrás.",
+        "→ **Pellizca la parte blanda** — abajo del hueso, con dos dedos, boca abierta para respirar.",
+        "→ **Diez minutos sin soltar** — nada de asomarte a medio camino a ver si ya.",
+        "→ **Nada de algodón adentro** — al sacarlo arranca el coágulo y vuelve a empezar.",
+        "→ **Después, humedad** — suero fisiológico, humidificador o bájale al calentador de noche, y uñas cortas."
+      ],
+      "fuente": "Mayo Clinic · KidsHealth"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuándo sí **vale una consulta**",
+      "bajada": "Guárdala: a las 2 a.m. no se piensa igual.",
+      "cuerpo": "No para después de 20 minutos de presión bien hecha. Fue después de un golpe fuerte en la cara o la cabeza. Se repite muy seguido sin explicación. O es un bebé menor de 2 años. Ninguna de estas es una emergencia de película: son motivo de valoración, con calma.",
+      "visual": {
+        "clase": "ninguno"
+      },
+      "fuente": "Mayo Clinic · Cleveland Clinic · KidsHealth"
+    }
+  ]
+}
