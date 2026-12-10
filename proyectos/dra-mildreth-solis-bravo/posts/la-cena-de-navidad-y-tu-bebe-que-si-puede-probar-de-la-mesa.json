@@ -1,0 +1,98 @@
+{
+  "slug": "la-cena-de-navidad-y-tu-bebe-que-si-puede-probar-de-la-mesa",
+  "tema": "La cena de Navidad y tu bebé: qué sí puede probar de la mesa",
+  "creado": "2026-12-14",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "La cena de Navidad y tu bebé: qué sí puede probar de la mesa 🎄\n\nSon las once de la noche del 24, el bebé lleva dos horas despierto de más y alguien de la familia ya le acercó la cuchara del ponche. Dijiste que no, te dijeron que exagerabas y acabaste cediendo para no hacer la escena enfrente de todos. No estás sola: la cena de Navidad con bebé es de las dudas que más llegan a consulta en diciembre, casi siempre al día siguiente.\n\n🥑 Antes del año, miel y sal no: la miel puede traer esporas que causan botulismo infantil y el riñón del bebé todavía no maneja bien la sal añadida. Eso deja fuera el buñuelo con miel y el pavo del platón, que viene salado y condimentado (AAP, KidsHealth).\n\n🥑 \"Una probadita de rompope no le hace nada\": el rompope y el ponche con piquete llevan alcohol, y el alcohol no se evapora porque la taza esté caliente. No hay cantidad segura de alcohol para un niño (AAP).\n\n✔️ Lo que sí preocupa en la mesa: nueces, pistaches, uvas enteras, espinas de bacalao y huesitos de pollo. Antes de los 4 años los molares no muelen bien y los niños comen caminando entre primos. Uvas en cuartos a lo largo, nueces molidas y bacalao revisado espina por espina (AAP).\n\n✔️ Qué sí puede probar, por edad: de 6 a 8 meses, verdura del guisado apartada antes de la sal; de 9 a 12, pavo deshebrado sin condimento fuerte; después del año, casi todo en porciones chicas. Porciones de prueba, no platos completos.\n\n💙 Si la Navidad pasada le diste una probadita de algo de esta lista y lo estás leyendo con el estómago apretado: respira. Tu bebé está bien. Esto no es para que cargues culpa de diciembres viejos, es para que este 24 tengas con qué contestar sin pelearte con nadie en la mesa.\n\n🔖 Guarda este post ahora, no el 24. Te va a servir dos veces: cuando estés armando el menú y decidas qué apartar sin sal antes de sazonar, y cuando alguien en la cena diga \"por una probadita no pasa nada\" y tú no quieras discutir, solo enseñar la lámina de la regla corta. Mándaselo también a quien va a cocinar y a la mamá del grupo que este año estrena bebé en la mesa.\n\n💬 ¿Cuál es la frase que te dicen cada Navidad sobre lo que tu bebé \"ya puede\" comer? Cuéntamela abajo, aquí te leo.\n\n📲 ¿Tu bebé empieza sólidos justo en estas fechas y no sabes por dónde arrancar? Eso se ve con calma y con un plan para su edad: consulta de alimentación complementaria en Durango. Agenda en Doctoralia, el enlace está en la biografía, o escríbeme por WhatsApp.",
+  "pilar": "prevención",
+  "objetivo": "guardar",
+  "nota": "7 láminas. Antes del año nada de miel ni sal añadida. Rompope y ponche con piquete llevan alcohol: nada para niños. Frutos secos y uvas enteras son riesgo de atragantamiento en menores de 4 años (uvas en cuartos a lo largo). Cuidado con espinas del bacalao y huesos chicos. Lámina central: tabla de la cena por edad.",
+  "hashtags": [
+    "#Atragantamiento",
+    "#NavidadConBebé",
+    "#PediatríaParaMamás",
+    "#AlimentaciónComplementaria",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*La cena de Navidad* **y tu bebé**",
+      "pregunta": "LA MESA DEL 24",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/la-cena-de-navidad-y-tu-bebe-que-si-puede-probar-de-la-mesa/pexels-6517965.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "RDNE Stock project",
+        "url": "https://www.pexels.com/photo/woman-carrying-a-baby-near-the-table-6517965/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Nada más* **tantito\"**",
+      "bajada": "La frase que vas a oír el 24.",
+      "cuerpo": "Son las once de la noche, el bebé lleva dos horas despierto de más y alguien ya le acercó la cuchara. \"Nada más tantito, para que pruebe\". Y tú no quisiste hacer la escena enfrente de toda la familia. Todos hemos cedido en algún momento. Esto no es para regañarte.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "small spoon with a bite of food"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Antes del año: **miel y sal no**",
+      "bajada": "Dos cosas que su cuerpo todavía no procesa.",
+      "cuerpo": "La miel puede traer esporas que causan botulismo infantil: el intestino del bebé menor de un año todavía no sabe defenderse de ellas. Y el riñón tampoco maneja bien la sal añadida. Eso deja fuera el buñuelo con miel y el pavo del platón, que viene salado y condimentado.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "honey jar with wooden dipper"
+      },
+      "fuente": "AAP · KidsHealth"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Una probadita de* **rompope\"**",
+      "bajada": "El alcohol no se evapora por estar caliente.",
+      "cuerpo": "El rompope y el ponche con piquete llevan alcohol, aunque la taza esté humeante y llena de fruta. No hay cantidad segura de alcohol para un niño: su hígado es chico y tarda mucho más en procesarlo. No es que estés exagerando. Es que su cuerpo no tiene cómo.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "mug of hot fruit punch with cinnamon stick"
+      },
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que **sí preocupa** en la mesa",
+      "bajada": "Tamaño, forma y prisa: esa es la combinación.",
+      "cuerpo": "La cena está llena de cosas del tamaño exacto de la vía aérea de un niño: nueces, pistaches, uvas enteras, trozos de bacalao con espinas, huesitos de pollo. Antes de los 4 años los molares todavía no muelen bien, y en Nochebuena los niños comen caminando, entre primos y ruido.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "grapes and mixed nuts"
+      },
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué sí puede probar, **por edad**",
+      "puntos": [
+        "→ **6 a 8 meses** Verdura cocida del guisado, apartada antes de la sal: calabaza, zanahoria, papa o chícharo machacados.",
+        "→ **9 a 12 meses** Pavo o pollo deshebrado sin piel ni condimento fuerte, y fruta cocida del ponche sin azúcar añadida.",
+        "→ **Después del año** Casi todo lo de la mesa en porciones chicas: ya entran la miel y una pizca de sal.",
+        "→ **Menores de 4 años** Uvas partidas en cuartos a lo largo, nueces molidas y bacalao revisado espina por espina.",
+        "→ **A ninguna edad** Rompope, ponche con piquete ni postres preparados con licor."
+      ],
+      "fuente": "AAP · OMS"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "La regla corta **del 24**",
+      "bajada": "Mándasela a quien va a cocinar.",
+      "cuerpo": "Antes del año: sin miel, sin sal añadida. Antes de los 4: nada entero y redondo. A ninguna edad: alcohol. Siempre: sentado, sin correr, con un adulto viéndolo comer. Si algo no cumple esto, se espera a la próxima Navidad. Van a venir muchas.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "small christmas dinner plate with baby portions"
+      }
+    }
+  ]
+}
