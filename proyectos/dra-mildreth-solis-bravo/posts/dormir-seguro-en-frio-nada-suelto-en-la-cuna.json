@@ -50,6 +50,7 @@
       "cuerpo": "La recomendación lleva años siendo la misma: bebé boca arriba, en su propia superficie firme y plana, con sábana ajustada y nada más. Sin cobijas sueltas, almohadas, peluches ni protectores de barrotes. Durante el primer año, así se baja el riesgo de asfixia y de muerte súbita del lactante.",
       "visual": {
         "clase": "icono",
+        "slug": "bare-crib-mattress-with-fitted-sheet",
         "iconoSugerido": "bare crib mattress with fitted sheet"
       },
       "fuente": "AAP · Recomendaciones de sueño seguro del lactante"
