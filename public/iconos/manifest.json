@@ -2019,6 +2019,28 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "oral-rehydration-salts-sachet-with-glass",
+  "nombre": "oral rehydration salts sachet with glass",
+  "etiquetas": [
+   "oral",
+   "rehydration",
+   "salts",
+   "sachet",
+   "with",
+   "glass",
+   "lupa",
+   "vidrio"
+  ],
+  "color": "#92A6B9",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 812389,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "oral rehydration salts sachet with glass",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "oral-rehydration-salts-sachet-with-glass-of-water",
   "nombre": "oral rehydration salts sachet with glass of water",
   "etiquetas": [
