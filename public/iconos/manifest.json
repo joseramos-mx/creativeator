@@ -1510,6 +1510,23 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "lit-sparkler-stick",
+  "nombre": "lit sparkler stick",
+  "etiquetas": [
+   "lit",
+   "sparkler",
+   "stick"
+  ],
+  "color": "#6D5723",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 510002,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "lit sparkler stick",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "llanto",
   "nombre": "llanto",
   "etiquetas": [
