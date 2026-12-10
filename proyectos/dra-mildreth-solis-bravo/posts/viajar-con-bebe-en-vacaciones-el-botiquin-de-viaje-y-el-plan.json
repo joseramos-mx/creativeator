@@ -60,6 +60,7 @@
       "cuerpo": "Sí hay. Lo que no hay a medianoche es tu pediatra, la cartilla de vacunación ni la dosis por peso ya anotada. Buscar todo eso con un bebé con fiebre en brazos es lo que vuelve larga una noche. El botiquín no es por si se enferma: es para no improvisar.",
       "visual": {
         "clase": "icono",
+        "slug": "pharmacy-cross-sign",
         "iconoSugerido": "pharmacy cross sign"
       }
     },
