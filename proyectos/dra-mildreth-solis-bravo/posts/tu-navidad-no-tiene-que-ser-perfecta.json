@@ -95,6 +95,7 @@
       "cuerpo": "Nadie crece acordándose del mantel. Se acuerdan de que los cargaron, de que hubo risas, de que mamá estaba ahí y no apurada. Tu Navidad puede ser a las ocho, en pijama y con la mitad del menú que imaginabas. Eso también cuenta como Navidad.",
       "visual": {
         "clase": "icono",
+        "slug": "christmas-star-ornament",
         "iconoSugerido": "christmas star ornament"
       }
     }
