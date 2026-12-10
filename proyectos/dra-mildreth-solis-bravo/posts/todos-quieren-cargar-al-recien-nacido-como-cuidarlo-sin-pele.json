@@ -1,0 +1,98 @@
+{
+  "slug": "todos-quieren-cargar-al-recien-nacido-como-cuidarlo-sin-pele",
+  "tema": "Todos quieren cargar al recién nacido: cómo cuidarlo en las visitas de diciembre sin pelearte con la familia",
+  "creado": "2026-12-22",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "\"Todos quieren cargarlo\" ❄️\n\nEs diciembre, la casa se llena y tu bebé de semanas se vuelve el centro de la reunión. Tú lo ves pasar de brazo en brazo y sientes algo en el estómago, pero no quieres ser la mamá exagerada frente a toda la familia. Cuidar a un recién nacido en las visitas de diciembre no es desconfiar de nadie: es que a esta edad el entorno es su única defensa.\n\n🎄 La escena real: nadie llega con mala intención. Llegan con amor, con tamales y, a veces, con un resfriado que ellos ni notaron.\n\n✔️ Qué lo protege antes de los 3 meses: sus primeras vacunas empiezan a los 2 meses y la de influenza hasta los 6. Mientras tanto lo cuidan las manos lavadas y los adultos al día con sus vacunas (AAP · Esquema Nacional de Vacunación de México).\n\n💋 \"Un besito no le hace nada\": la boca de un adulto deja virus que a nosotros nos dan un fuego labial o tres días de gripa. En un bebé de semanas eso puede terminar en valoración médica. Besos en los pies, valen igual (KidsHealth).\n\n🌡️ Por qué importa: en menores de 3 meses la fiebre no se observa en casa, se valora el mismo día y muchas veces implica estudios y hospital (AAP · Mayo Clinic).\n\n🗣️ Frases que sí funcionan: \"pásale, primero al lavabo\", \"si andas con tos, salúdalo de lejos\", \"besos en los pies\", \"acaba de comer, mejor aquí conmigo\".\n\n💙 Si ya lo besaron en la cara, si ya pasó de brazo en brazo en la posada pasada y te quedaste callada: no hiciste nada malo. Poner límites con la familia que amas es de las cosas más difíciles de esta etapa, y nadie te enseñó cómo. No estás siendo intensa, estás cuidando. Si te cuesta decirlo tú, que lo diga este post por ti: mándaselo a tu mamá, a tu suegra, al grupo familiar de diciembre. A veces leerlo de fuera pesa distinto que oírlo de la mamá cansada.\n\n💬 ¿Cuál frase te ha funcionado para poner el límite sin que nadie se ofenda? Léanse entre ustedes, aquí salen las mejores.\n\n🔖 Guárdalo antes de la primera cena: la lámina de \"las reglas de la casa\" se recorta y se reenvía por WhatsApp tal cual, sin que tengas que explicar nada.\n\n📲 ¿Tu bebé tiene menos de 3 meses, nació prematuro o quieres revisar su crecimiento antes de las fiestas? Agenda tu consulta en Durango por Doctoralia, el enlace está en la biografía, o escríbenos por WhatsApp. Atención presencial.\n\n#ReciénNacido #VisitasDeDiciembre #Neonatologia #CrianzaSinCulpa #PediatraDurango",
+  "pilar": "prevención",
+  "objetivo": "compartir",
+  "nota": "6 láminas. Visitas de diciembre y bebés menores de 3 meses. Lavarse las manos antes de cargarlo, nada de besos en la cara, quien tenga gripa saluda de lejos, no pasarlo de brazo en brazo. Frases amables para poner límites con la familia. Tono cálido, sin regañar a los abuelos.",
+  "hashtags": [
+    "#ReciénNacido",
+    "#VisitasDeDiciembre",
+    "#Neonatologia",
+    "#CrianzaSinCulpa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*\"Todos quieren* **cargarlo\"**",
+      "pregunta": "Diciembre con recién nacido",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/todos-quieren-cargar-al-recien-nacido-como-cuidarlo-sin-pele/pexels-12106982.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Tim Mossholder",
+        "url": "https://www.pexels.com/photo/elderly-woman-holding-a-baby-12106982/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "**CONFIESA**",
+      "bajada": "Pedir cuidados no es desconfiar de nadie.",
+      "cuerpo": "Llega la cena y el bebé empieza a pasar de brazo en brazo. Tu suegra, tu tía, el primo que llegó tosiendo. Tú quieres decir algo y no sabes cómo, porque nadie quiere ser la mamá exagerada en su propia sala. Todas hemos dejado pasar ese momento con tal de no incomodar.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "christmas tree with gift boxes"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "Antes de los 3 meses, lo protege el entorno.",
+      "cuerpo": "Un bebé de menos de 3 meses todavía está estrenando defensas. Sus primeras vacunas empiezan a los 2 meses y la de influenza no entra hasta los 6. Mientras tanto, quien lo protege es la gente de alrededor: manos lavadas, adultos al día con sus vacunas y menos cambios de brazos.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "vaccination record card booklet"
+      },
+      "fuente": "AAP · Esquema Nacional de Vacunación de México"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Un besito* **no le hace nada\"**",
+      "bajada": "Besos en los pies: valen exactamente igual.",
+      "cuerpo": "Lo dicen con todo el cariño del mundo, y el cariño no está en duda. Pero la boca de un adulto deja en la cara del bebé virus que a nosotros nos dan un fuego labial o una gripa de tres días. En un bebé de semanas, eso mismo puede terminar en valoración médica.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "red lipstick kiss mark stamp"
+      },
+      "fuente": "KidsHealth"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Por qué **importa tanto**",
+      "bajada": "La fiebre a esta edad no se observa en casa.",
+      "cuerpo": "En un bebé menor de 3 meses, la fiebre es motivo de valoración el mismo día, y muchas veces implica estudios y hospital. No te lo digo para asustarte. Te lo digo para que entiendas por qué una gripa que en la cena pasó desapercibida puede costarles el diciembre completo.",
+      "visual": {
+        "clase": "icono",
+        "slug": "digital-thermometer",
+        "iconoSugerido": "digital thermometer"
+      },
+      "fuente": "AAP · Mayo Clinic"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Frases que **sí funcionan**",
+      "puntos": [
+        "→ **\"Pásale, primero al lavabo\"**: lo dices como bienvenida, no como condición. Deja jabón y una toalla limpia a la vista y casi nadie lo discute.",
+        "→ **\"Si andas con tos, salúdalo de lejos\"**: mándalo al grupo de WhatsApp antes de la reunión. Avisado no es corregido.",
+        "→ **\"Besos en los pies\"**: es la regla más fácil de recordar y la que mejor respetan los abuelos.",
+        "→ **\"Acaba de comer, mejor aquí conmigo\"**: cierra el paso de brazo en brazo sin negarle el bebé a nadie.",
+        "→ **\"Ya se cansó\"**: el bebé siempre puede retirarse a su cuarto. No tiene que justificarse."
+      ]
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Las reglas de **la casa**",
+      "bajada": "Mándaselas a quien vaya a visitarlos.",
+      "cuerpo": "Manos lavadas antes de cargarlo. Besos, en los pies. Si traes tos, gripa o fuego labial, lo saludas de lejos. No se pasa de brazo en brazo. Y cuando mamá dice que ya, ya. No es desconfianza ni manía: es un bebé que apenas está estrenando defensas.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "soap bar with bubbles"
+      }
+    }
+  ]
+}
