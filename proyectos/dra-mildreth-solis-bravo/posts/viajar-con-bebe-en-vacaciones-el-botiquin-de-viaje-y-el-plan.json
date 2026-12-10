@@ -49,6 +49,7 @@
       "cuerpo": "En el despegue y el aterrizaje cambia la presión y el oído medio se queja. Tragar ayuda a emparejarla. Por eso el pecho, el biberón o el chupón justo en esos dos momentos hacen que al bebé le moleste menos. No evita todo, pero es lo más simple que tienes a la mano.",
       "visual": {
         "clase": "icono",
+        "slug": "airplane-taking-off",
         "iconoSugerido": "airplane taking off"
       },
       "fuente": "AAP"
