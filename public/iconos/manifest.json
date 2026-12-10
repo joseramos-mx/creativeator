@@ -1946,6 +1946,24 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "open-suitcase-being-packed",
+  "nombre": "open suitcase being packed",
+  "etiquetas": [
+   "open",
+   "suitcase",
+   "being",
+   "packed"
+  ],
+  "color": "#6F8F92",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1232468,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "open suitcase being packed",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "open-window-fresh-air",
   "nombre": "open window fresh air",
   "etiquetas": [
