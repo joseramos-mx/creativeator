@@ -39,6 +39,7 @@
       "cuerpo": "Llegó tu mamá, vio el ombligo del bebé y sacó una moneda. Y tú, a tres semanas del parto y durmiendo por tramos, no tenías energía para discutir. Todos hemos cedido en algún momento. Estos consejos no vienen de mala fe: vienen de generaciones que hicieron lo que pudieron con lo que sabían.",
       "visual": {
         "clase": "icono",
+        "slug": "silver-coin",
         "iconoSugerido": "silver coin"
       }
     },
