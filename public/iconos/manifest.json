@@ -1867,6 +1867,26 @@
   "fecha": "2026-09-06"
  },
  {
+  "slug": "map-location-pin-on-folded-road-map",
+  "nombre": "map location pin on folded road map",
+  "etiquetas": [
+   "map",
+   "location",
+   "pin",
+   "on",
+   "folded",
+   "road"
+  ],
+  "color": "#D7D6CD",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 590085,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "map location pin on folded road map",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "melanin-pigment-drop-fading",
   "nombre": "melanin pigment drop fading",
   "etiquetas": [
