@@ -36,6 +36,7 @@
       "cuerpo": "Todos hemos vivido esa escena: el tío saca la caja, los primos ya traen una encendida y tu hijo estira la mano. Y tú quedas como la exagerada. No vengo a juzgarte ni a borrar tu infancia. Vengo a darte con qué sostener ese no.",
       "visual": {
         "clase": "icono",
+        "slug": "small-paper-firecracker",
         "iconoSugerido": "small paper firecracker"
       }
     },
