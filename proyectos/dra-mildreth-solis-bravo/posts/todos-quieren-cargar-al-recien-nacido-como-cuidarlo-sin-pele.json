@@ -97,6 +97,7 @@
       "cuerpo": "Manos lavadas antes de cargarlo. Besos, en los pies. Si traes tos, gripa o fuego labial, lo saludas de lejos. No se pasa de brazo en brazo. Y cuando mamá dice que ya, ya. No es desconfianza ni manía: es un bebé que apenas está estrenando defensas.",
       "visual": {
         "clase": "icono",
+        "slug": "soap-bar-with-bubbles",
         "iconoSugerido": "soap bar with bubbles"
       }
     }
