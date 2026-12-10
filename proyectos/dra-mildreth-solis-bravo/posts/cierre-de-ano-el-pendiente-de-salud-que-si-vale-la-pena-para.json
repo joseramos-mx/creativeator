@@ -62,6 +62,7 @@
       "cuerpo": "Es la frase más repetida y hasta tiene lógica. Pero el control anual no existe para curar algo: existe para encontrar lo que todavía no da síntomas. Un ojo que no ve bien, una curva de crecimiento que se salió, una vacuna que quedó pendiente. Nada de eso duele al principio.",
       "visual": {
         "clase": "icono",
+        "slug": "medical-folder-with-child-growth-curve",
         "iconoSugerido": "medical folder with child growth curve"
       }
     },
