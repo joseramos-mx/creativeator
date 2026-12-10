@@ -498,6 +498,22 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "burning-matchstick",
+  "nombre": "burning matchstick",
+  "etiquetas": [
+   "burning",
+   "matchstick"
+  ],
+  "color": "#B0712C",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 468946,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "burning matchstick",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "button-battery-next-to-two-magnetic-balls",
   "nombre": "button battery next to two magnetic balls",
   "etiquetas": [
