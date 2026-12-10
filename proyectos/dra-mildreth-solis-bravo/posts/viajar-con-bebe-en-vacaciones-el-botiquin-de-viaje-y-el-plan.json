@@ -94,6 +94,7 @@
       "cuerpo": "Guárdala. En carretera, paren cada 2 horas: el bebé estira, come y tú también descansas. En avión, pecho o biberón al despegar y al aterrizar. Y antes de salir, ubica en el mapa la clínica u hospital más cercano al destino y guárdalo en el celular.",
       "visual": {
         "clase": "icono",
+        "slug": "map-location-pin-on-folded-road-map",
         "iconoSugerido": "map location pin on folded road map"
       },
       "fuente": "AAP"
