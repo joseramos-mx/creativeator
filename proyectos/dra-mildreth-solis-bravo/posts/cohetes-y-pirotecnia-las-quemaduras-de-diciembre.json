@@ -47,6 +47,7 @@
       "cuerpo": "La recomendación es sencilla: la pirotecnia la manejan profesionales, y ningún niño la enciende ni la sostiene. Tampoco las luces de bengala. Arden con calor suficiente para fundir algunos metales, y el niño las sujeta a un palmo de su cara y de su ropa.",
       "visual": {
         "clase": "icono",
+        "slug": "lit-sparkler-stick",
         "iconoSugerido": "lit sparkler stick"
       },
       "fuente": "AAP"
