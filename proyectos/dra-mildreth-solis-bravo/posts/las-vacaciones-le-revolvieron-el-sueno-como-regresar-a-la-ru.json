@@ -39,6 +39,7 @@
       "cuerpo": "Se durmió a medianoche tres días seguidos. Entre la posada, la cena en casa de la abuela y los primos corriendo, cortar el festejo no era opción. Ahora pide dormir a las once y despierta de malas a las diez. No se te descompuso: se le corrió el horario.",
       "visual": {
         "clase": "icono",
+        "slug": "party-pinata",
         "iconoSugerido": "party piñata"
       }
     },
