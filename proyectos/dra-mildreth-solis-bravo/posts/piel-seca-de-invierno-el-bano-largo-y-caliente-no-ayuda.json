@@ -96,6 +96,7 @@
       "cuerpo": "Si aparecen parches que pican y se repiten en mejillas o en los pliegues de codos y rodillas, si no mejora en dos semanas de crema diaria, si la comezón lo despierta de noche o la piel se agrieta y supura, puede tratarse de dermatitis atópica y conviene valorarla.",
       "visual": {
         "clase": "icono",
+        "slug": "calendar-page-with-jar-of-cream",
         "iconoSugerido": "calendar page with jar of cream"
       },
       "fuente": "AAP · Cleveland Clinic"
