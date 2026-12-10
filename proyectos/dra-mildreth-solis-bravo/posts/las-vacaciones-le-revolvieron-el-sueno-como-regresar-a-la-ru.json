@@ -74,6 +74,7 @@
       "cuerpo": "Se ve como berrinches, poca tolerancia, dificultad para poner atención y mañanas peleadas. Si el primer día de escuela o guardería lo agarra con el reloj corrido dos horas, las dos primeras semanas van a ser cuesta arriba para él y para ti. Mejor llegar con el horario ya acomodado.",
       "visual": {
         "clase": "icono",
+        "slug": "school-backpack",
         "iconoSugerido": "school backpack"
       },
       "fuente": "AAP"
