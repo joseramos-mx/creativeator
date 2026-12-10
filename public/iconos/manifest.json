@@ -416,6 +416,26 @@
   "fecha": "2026-10-22"
  },
  {
+  "slug": "bathtub-with-faucet-and-rubber-duck",
+  "nombre": "bathtub with faucet and rubber duck",
+  "etiquetas": [
+   "bathtub",
+   "with",
+   "faucet",
+   "and",
+   "rubber",
+   "duck"
+  ],
+  "color": "#306A73",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 803878,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "bathtub with faucet and rubber duck",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "bed-with-pillow-at-night",
   "nombre": "bed with pillow at night",
   "etiquetas": [
