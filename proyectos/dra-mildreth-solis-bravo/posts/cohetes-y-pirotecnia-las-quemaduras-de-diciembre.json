@@ -59,6 +59,7 @@
       "cuerpo": "La bengala no explota: arde. Y arde quieta, en la mano, cerca de la cara, cerca del suéter. Por eso es de los artefactos que más quemaduras provoca en niños pequeños, justo en los que parecían la opción segura. Lo chiquito no es lo mismo que lo leve.",
       "visual": {
         "clase": "icono",
+        "slug": "burning-matchstick",
         "iconoSugerido": "burning matchstick"
       },
       "fuente": "AAP"
