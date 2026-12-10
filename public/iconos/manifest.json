@@ -1079,6 +1079,26 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "folded-baby-blanket",
+  "nombre": "folded baby blanket",
+  "etiquetas": [
+   "folded",
+   "baby",
+   "blanket",
+   "bebe",
+   "nino",
+   "recien-nacido"
+  ],
+  "color": "#DA9198",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 827568,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "folded baby blanket",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "folded-wool-scarf-3d-render",
   "nombre": "folded wool scarf 3D render",
   "etiquetas": [
