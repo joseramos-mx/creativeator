@@ -2914,6 +2914,23 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "tangled-christmas-lights",
+  "nombre": "tangled christmas lights",
+  "etiquetas": [
+   "tangled",
+   "christmas",
+   "lights"
+  ],
+  "color": "#4A7154",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 937723,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "tangled christmas lights",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "termometro",
   "nombre": "termometro",
   "etiquetas": [
