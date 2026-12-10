@@ -1776,6 +1776,28 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "mug-of-hot-fruit-punch-with-cinnamon-stick",
+  "nombre": "mug of hot fruit punch with cinnamon stick",
+  "etiquetas": [
+   "mug",
+   "of",
+   "hot",
+   "fruit",
+   "punch",
+   "with",
+   "cinnamon",
+   "stick"
+  ],
+  "color": "#6E2D11",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1076150,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "mug of hot fruit punch with cinnamon stick",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "open-medicine-drawer-with-boxes",
   "nombre": "open medicine drawer with boxes",
   "etiquetas": [
