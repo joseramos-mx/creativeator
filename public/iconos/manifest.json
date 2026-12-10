@@ -2676,6 +2676,25 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "wooden-drawer-with-loose-papers",
+  "nombre": "wooden drawer with loose papers",
+  "etiquetas": [
+   "wooden",
+   "drawer",
+   "with",
+   "loose",
+   "papers"
+  ],
+  "color": "#8F5733",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 804957,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "wooden drawer with loose papers",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "wooden-hourglass",
   "nombre": "wooden hourglass",
   "etiquetas": [
