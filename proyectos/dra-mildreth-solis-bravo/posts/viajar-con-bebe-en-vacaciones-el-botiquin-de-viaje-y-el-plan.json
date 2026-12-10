@@ -38,6 +38,7 @@
       "cuerpo": "Hiciste la maleta tres veces. Cupieron los trajes de baño, el cargador y el peluche. El botiquín se quedó en la mesa, porque pensaste: si pasa algo, allá hay farmacias. Todas lo hemos hecho. El problema no es la farmacia: es buscarla a las tres de la mañana en una ciudad que no conoces.",
       "visual": {
         "clase": "icono",
+        "slug": "open-suitcase-being-packed",
         "iconoSugerido": "open suitcase being packed"
       }
     },
