@@ -1,0 +1,96 @@
+{
+  "slug": "cierre-de-ano-el-pendiente-de-salud-que-si-vale-la-pena-para",
+  "tema": "Cierre de año: el pendiente de salud que sí vale la pena para 2027",
+  "creado": "2026-12-30",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "El pendiente de salud que sí vale la pena para 2027 ✔️\n\nSe acaba el año y la lista mental ya está llena: hacer ejercicio, dormir mejor, organizarse. Y abajo, chiquito, lleva meses el mismo renglón: la consulta de control del niño sano. La cartilla sigue en el cajón y la última vez que lo pesaron fue cuando se enfermó. No es descuido tuyo, es que el año se fue en trabajo, escuela y gripas. Enero es buen momento para cerrar ese pendiente, y esta vez sí es realista.\n\n🗓️ El control del niño sano no depende de que esté enfermo: se recomiendan varias visitas de control en los primeros dos años y al menos una cada año a partir de los 3 (AAP).\n\n🧠 Qué se revisa en una sola visita: peso, talla, curva de crecimiento, desarrollo y lenguaje, sueño, alimentación y las dudas que traes guardadas desde hace meses.\n\n👁️ Vista y dientes: la vista se revisa desde los 3 años, cuando el ojo todavía está aprendiendo y un problema se corrige mejor (AAP). Y la caries está entre las enfermedades crónicas más frecuentes de la infancia, y empieza sin doler (OMS).\n\n💉 Vacunas pendientes: si quedaron huecos, el esquema no se pierde ni se empieza de cero, se retoma donde se quedó (Esquema Nacional de Vacunación de México).\n\n✔️ Qué sí hacer esta semana: saca la cartilla, revisa el último registro y elige un día de enero que no choque con la escuela. Eso es todo. El resto se resuelve en la consulta.\n\n💙 Si este año no lo llevaste a control, no pasó nada grave y no eres una mala mamá. Sobreviviste a un año entero con un niño chiquito, que no es poca cosa. No estás sola en esto y no vengo a regañarte: vengo a que el pendiente deje de pesarte.\n\n💬 Cuéntame: ¿cuál es el pendiente que más se te ha repetido este año? Lo leo abajo.\n\n🔖 Guarda este post para cuando estés organizando enero, y mándaselo a esa amiga que siempre dice \"ya le toca revisión\" y nunca encuentra el momento. A ella le va a servir igual que a ti.\n\n📲 ¿Tu peque no ha tenido su revisión anual, o tienes dudas de si le falta alguna vacuna? Enero es el mes para resolverlo con calma, sin que haya fiebre de por medio. Agenda su consulta de control en Durango por Doctoralia, con el enlace en mi biografía, o escríbeme por WhatsApp si quieres preguntar antes qué incluye la visita. Gracias por un año de confianza: nos vemos en enero. 💙",
+  "pilar": "prevención",
+  "objetivo": "agendar",
+  "nota": "6 láminas. Propósitos realistas en lugar de listas imposibles: revisar la cartilla y vacunas pendientes, agendar el control anual del niño sano, revisión de vista y dientes. Cierre agradeciendo a las familias por el año. El cierre nombra la consulta de control para enero.",
+  "hashtags": [
+    "#ControlDelNiñoSano",
+    "#CierreDeAño",
+    "#CartillaDeVacunación",
+    "#CrianzaSinCulpa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*El pendiente de salud* **para 2027**",
+      "pregunta": "Antes de cerrar el año",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/cierre-de-ano-el-pendiente-de-salud-que-si-vale-la-pena-para/pexels-6336786.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Tima Miroshnichenko",
+        "url": "https://www.pexels.com/photo/grayscale-photo-of-woman-putting-chocolate-spread-on-bread-with-a-boy-looking-6336786/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Se me pasó* **el año\"**",
+      "bajada": "El año se fue. La cita sigue ahí.",
+      "cuerpo": "Diciembre llegó y la cartilla sigue en el cajón. La última vez que lo pesaron fue cuando se enfermó, en marzo. No es descuido: es que el año se te fue en trabajo, escuela, gripas y pendientes. A muchas nos pasa. Y se arregla con una cita, no con culpa.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "vaccination record booklet in an open drawer"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La consulta* **del niño sano**",
+      "bajada": "No hace falta que esté enfermo para llevarlo.",
+      "cuerpo": "El control del niño sano no depende de que haya síntomas. La AAP recomienda varias visitas de control durante los primeros dos años y al menos una cada año a partir de los 3. Ahí se mide, se pesa, se revisa el desarrollo y se ponen al día las vacunas.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "height measuring ruler for kids"
+      },
+      "fuente": "AAP (Bright Futures)"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Si no está enfermo,* **para qué\"**",
+      "bajada": "Lo importante casi nunca avisa con fiebre.",
+      "cuerpo": "Es la frase más repetida y hasta tiene lógica. Pero el control anual no existe para curar algo: existe para encontrar lo que todavía no da síntomas. Un ojo que no ve bien, una curva de crecimiento que se salió, una vacuna que quedó pendiente. Nada de eso duele al principio.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "medical folder with child growth curve"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que se detecta **a tiempo**",
+      "bajada": "Antes se encuentra, más fácil se resuelve.",
+      "cuerpo": "La vista se revisa desde los 3 años, cuando el ojo todavía está aprendiendo y un problema se corrige mucho mejor. La caries está entre las enfermedades crónicas más frecuentes de la infancia y empieza sin dolor. Y una vacuna atrasada no se pierde: se completa donde se quedó.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "kids eyeglasses next to a toothbrush"
+      },
+      "fuente": "AAP · OMS · Esquema Nacional de Vacunación de México"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cinco pendientes que **sí se cumplen**",
+      "puntos": [
+        "→ **Saca la cartilla** Ábrela hoy y busca el último registro. Si hay huecos, se retoman; no se empieza de cero.",
+        "→ **Agenda el control anual** Peso, talla, desarrollo, alimentación y vacunas en una sola visita.",
+        "→ **Revisa la vista** Desde los 3 años, aunque no se queje de nada y vea la tele de lejos.",
+        "→ **Revisa los dientes** Una vez al año, aunque los de leche se vayan a caer.",
+        "→ **Apunta la fecha** Elige el día ahorita, antes de que el año vuelva a correr solo."
+      ]
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Gracias por* **este año**",
+      "bajada": "Una cita, no una lista imposible.",
+      "cuerpo": "Gracias por cada consulta, cada duda a media noche y cada familia que confió este año. Si algo vale la pena para 2027, no es un propósito gigante: es una revisión de control en enero. Una visita y te quitas el pendiente de todo el año. Guarda esto donde lo vuelvas a ver.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "january calendar page with a circled date"
+      }
+    }
+  ]
+}
