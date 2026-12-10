@@ -231,6 +231,28 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "alarm-clock-with-christmas-bauble",
+  "nombre": "alarm clock with christmas bauble",
+  "etiquetas": [
+   "alarm",
+   "clock",
+   "with",
+   "christmas",
+   "bauble",
+   "reloj",
+   "tiempo",
+   "horas"
+  ],
+  "color": "#D7736F",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1146141,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "alarm clock with christmas bauble",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "alerta",
   "nombre": "alerta",
   "etiquetas": [
