@@ -39,6 +39,7 @@
       "cuerpo": "Son las tres de la mañana, la casa está helada y le echas encima la cobija de la abuela. Lo arropas bien y te duermes más tranquila. Todas hemos hecho algo así. El frío de madrugada asusta, y a casi ninguna nos explicaron por qué la cuna va vacía.",
       "visual": {
         "clase": "icono",
+        "slug": "folded-baby-blanket",
         "iconoSugerido": "folded baby blanket"
       }
     },
