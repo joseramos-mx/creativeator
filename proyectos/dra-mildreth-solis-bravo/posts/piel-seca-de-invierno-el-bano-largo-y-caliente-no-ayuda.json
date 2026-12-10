@@ -39,6 +39,7 @@
       "cuerpo": "Hace frío, el agua sale calientita y el baño es el único momento del día en que los dos están tranquilos. El problema no es bañarlo. Es que el agua muy caliente y veinte minutos adentro le quitan a la piel la capa de grasa que la protege.",
       "visual": {
         "clase": "icono",
+        "slug": "bathtub-with-faucet-and-rubber-duck",
         "iconoSugerido": "bathtub with faucet and rubber duck"
       }
     },
