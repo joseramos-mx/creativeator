@@ -2088,6 +2088,28 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "school-backpack-with-crayons",
+  "nombre": "school backpack with crayons",
+  "etiquetas": [
+   "school",
+   "backpack",
+   "with",
+   "crayons",
+   "escuela",
+   "clases",
+   "salon",
+   "regreso"
+  ],
+  "color": "#6B766F",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1235685,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "school backpack with crayons",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "serum-dropper-bottle",
   "nombre": "serum dropper bottle",
   "etiquetas": [
