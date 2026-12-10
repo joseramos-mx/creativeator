@@ -1,0 +1,95 @@
+{
+  "slug": "viajar-con-bebe-en-vacaciones-el-botiquin-de-viaje-y-el-plan",
+  "tema": "Viajar con bebé en vacaciones: el botiquín de viaje y el plan",
+  "creado": "2026-12-18",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Viajar con bebé: el plan 🌡️\n\nLa maleta ya está hecha y revisada tres veces: trajes de baño, cargadores, el peluche que no se negocia. Y el botiquín de viaje sigue en la mesa del comedor, porque total, en el destino hay farmacias. Antes de estas vacaciones, dedícale diez minutos: no es para que algo salga mal, es para que si sale, no tengas que improvisar a medianoche en una ciudad que no conoces.\n\n🤱 Oídos en el despegue y el aterrizaje: con el cambio de presión el oído medio se queja, y tragar ayuda a emparejarla. Pecho, biberón o chupón justo en esos dos momentos hace que moleste menos (AAP).\n\n🌡️ Lo que de verdad pasa en el viaje: no son cosas raras. Es calor, comida distinta, horarios nuevos y poco sueño: diarrea, vómito, fiebre, mocos. La mayoría se maneja en casa con hidratación, y el suero oral es justo el que nadie empaca (OMS).\n\n✔️ El botiquín que sí vas a usar: termómetro (el de casa, el que ya sabes leer), suero oral, suero fisiológico para la nariz, el antipirético que tu pediatra ya te indicó con la dosis por peso anotada en papel, y la cartilla de vacunación, original o en foto. Nada más. Cabe en una bolsa chica.\n\n😴 El plan, además del botiquín: en carretera, paradas cada 2 horas para que el bebé estire, coma y tú descanses. Y antes de salir, ubica en el mapa la clínica u hospital más cercano al destino y guárdalo en el celular.\n\n🔖 Guarda este post ahora, no \"al rato\": lo vas a abrir el día que estés haciendo la maleta y no te acuerdes qué faltaba, y otra vez en la carretera cuando dudes si ya toca parar. Es una lista de cinco cosas, se revisa en dos minutos y sirve para el viaje de diciembre, el de Semana Santa y el del próximo verano. Y mándaselo a la mamá que ya te dijo que va a viajar con su bebé por primera vez: es el tipo de cosa que se agradece antes, no después.\n\n💙 Si ya viajaste sin botiquín y no pasó nada, qué bueno. Si viajaste y sí pasó, no fue por descuidada: nadie nace sabiendo armar una maleta con un bebé encima. Esto no es una lista para sentirte mal por lo que no llevaste, es para que el próximo viaje te ocupe la cabeza en otra cosa.\n\n💬 ¿Qué fue lo que más te hizo falta en tu primer viaje con bebé? Lo leo abajo, a alguien le va a servir.\n\n📲 ¿Vas a viajar y no sabes si tu bebé está listo, o quieres dejar anotada la dosis por peso antes de salir? Esa consulta se resuelve en una visita. Agenda tu consulta en Durango por Doctoralia, con el enlace en la biografía, o escríbenos por WhatsApp si tu viaje ya está encima.",
+  "pilar": "prevención",
+  "objetivo": "guardar",
+  "nota": "7 láminas. Lista del botiquín de viaje: termómetro, suero oral, suero fisiológico, antipirético con la dosis por peso anotada, cartilla de vacunación. Pecho o biberón en despegue y aterrizaje para los oídos. Paradas cada 2 horas en carretera. Ubicar la clínica más cercana al destino. No repetir el tema de la silla del coche, ya salió en reel.",
+  "hashtags": [
+    "#HidratacionInfantil",
+    "#VacacionesConBebe",
+    "#PediatriaParaMamas",
+    "#BotiquinDeViaje",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Viajar con bebé:* **el plan**",
+      "pregunta": "Vacaciones con bebé",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/viajar-con-bebe-en-vacaciones-el-botiquin-de-viaje-y-el-plan/pexels-3943884.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Anna Shvets",
+        "url": "https://www.pexels.com/photo/woman-with-a-face-mask-standing-on-an-escalator-3943884/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Lo compro* **allá si pasa\"**",
+      "cuerpo": "Hiciste la maleta tres veces. Cupieron los trajes de baño, el cargador y el peluche. El botiquín se quedó en la mesa, porque pensaste: si pasa algo, allá hay farmacias. Todas lo hemos hecho. El problema no es la farmacia: es buscarla a las tres de la mañana en una ciudad que no conoces.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "open suitcase being packed"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "Tragar empareja la presión del oído.",
+      "cuerpo": "En el despegue y el aterrizaje cambia la presión y el oído medio se queja. Tragar ayuda a emparejarla. Por eso el pecho, el biberón o el chupón justo en esos dos momentos hacen que al bebé le moleste menos. No evita todo, pero es lo más simple que tienes a la mano.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "airplane taking off"
+      },
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"En el destino* **hay farmacia\"**",
+      "cuerpo": "Sí hay. Lo que no hay a medianoche es tu pediatra, la cartilla de vacunación ni la dosis por peso ya anotada. Buscar todo eso con un bebé con fiebre en brazos es lo que vuelve larga una noche. El botiquín no es por si se enferma: es para no improvisar.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "pharmacy cross sign"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Lo que de verdad* **pasa en el viaje**",
+      "cuerpo": "En vacaciones los niños no se enferman de cosas raras. Se enferman de calor, de comida distinta, de dormir mal y de horarios nuevos: diarrea, vómito, fiebre, mocos. Casi todo se maneja en casa con hidratación. El suero oral es el que más se usa y el que nadie empaca.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "oral rehydration salts sachet with glass of water"
+      },
+      "fuente": "OMS"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El botiquín que **sí vas a usar**",
+      "puntos": [
+        "→ **Termómetro** El de casa, el que ya sabes leer. No estrenes uno a mitad del viaje.",
+        "→ **Suero oral** Sobres o botella. Es lo primero que se necesita y lo último que se empaca.",
+        "→ **Suero fisiológico** Para la nariz. Con el aire seco del avión o del mar, los mocos se espesan.",
+        "→ **Antipirético con su dosis anotada** La que tu pediatra calculó por peso, escrita en papel dentro del botiquín.",
+        "→ **Cartilla de vacunación** Original o foto en el celular. Si los atienden allá, es lo primero que piden."
+      ],
+      "fuente": "Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*El plan,* **antes de salir**",
+      "bajada": "Tres minutos hoy. Cero búsquedas a medianoche.",
+      "cuerpo": "Guárdala. En carretera, paren cada 2 horas: el bebé estira, come y tú también descansas. En avión, pecho o biberón al despegar y al aterrizar. Y antes de salir, ubica en el mapa la clínica u hospital más cercano al destino y guárdalo en el celular.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "map location pin on folded road map"
+      },
+      "fuente": "AAP"
+    }
+  ]
+}
