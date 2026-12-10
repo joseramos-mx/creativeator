@@ -1,0 +1,98 @@
+{
+  "slug": "dia-de-los-santos-inocentes-mitos-de-crianza-que-parecen-ino",
+  "tema": "Día de los Santos Inocentes: mitos de crianza que parecen inocentada",
+  "creado": "2026-12-28",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Mitos de crianza que parecen inocentada 🌡️\n\nHoy 28 de diciembre todo mundo anda inventando bromas, y resulta que los mitos de crianza que de verdad se siguen repitiendo suenan igual de inventados. La moneda en el ombligo, el agua de anís, el pecho que \"se enfrió\". A ti te los dijeron con el bebé en brazos, sin dormir y sin ganas de discutir con nadie. Aquí van cinco, con su verdad en una línea.\n\n🌡️ Los dientes no dan fiebre alta: dan baba, encías molestas y mal humor, y a lo mucho unas décimas. Si trae 38.5, hay que buscar la causa real y no culpar al colmillo (AAP, Mayo Clinic).\n\n🤱 \"Es que el pecho se le enfrió\": la leche sale a temperatura del cuerpo siempre, aunque salgas sin suéter. El cólico del lactante es un intestino que apenas está aprendiendo a trabajar.\n\n🥑 El agua de anís para el cólico: antes de los 6 meses solo va leche, materna o de fórmula. Las infusiones la desplazan y no todas las hierbas son inocuas para un bebé (OMS, AAP).\n\n✔️ Y los dos clásicos: la moneda no cierra el ombligo (irrita la piel y la puede infectar; la hernia umbilical casi siempre cierra sola), y el bebé gordito no es el más sano: lo sano es que crezca siguiendo su propia curva (KidsHealth, OMS).\n\n💙 Si ya pusiste la moneda, si ya diste el tecito, si ya dijiste \"son los dientes\": no pasa nada. Lo hiciste con la misma intención con la que te lo dijeron. Nadie llega a la maternidad sabiendo, y nadie debería llegar con culpa. Esto no es para pelearte con tu mamá en la cena: es para que las dos tengan la misma información. Mándaselo a la abuela que te lo dijo, a tu hermana que está por parir, al grupo de mamás donde esto se repite cada semana. Se comparte mejor con humor que con regaño.\n\n💬 ¿Cuál de estos cinco te dijeron a ti? Cuéntamelo abajo, que esa lista siempre tiene sorpresas.\n\n🔖 Guárdalo para la próxima reunión familiar, cuando salga el tema y no te acuerdes del dato exacto. Y compártelo con quien te quiere y te aconseja: ese consejo venía de cariño, solo le faltaba información.\n\n📲 ¿Tu bebé tiene cólicos, no sube de peso como esperabas o traes dudas con el ombligo? Eso se ve en consulta, no en comentarios. Agenda tu cita en Doctoralia, con el enlace en la biografía, o escríbeme por WhatsApp. Consulta en Durango.",
+  "pilar": "mitos",
+  "objetivo": "compartir",
+  "nota": "7 láminas. Tono divertido. Mitos que suenan a broma pero se siguen creyendo: el ombligo se cura con moneda, los dientes dan fiebre alta, el pecho de leche fría da cólico, el agua de anís para el cólico, el bebé gordito está más sano. Cada uno con la verdad en una línea.",
+  "hashtags": [
+    "#CólicoDelLactante",
+    "#DíaDeLosInocentes",
+    "#PediatraParaMamás",
+    "#CrianzaSinCulpa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Mitos que parecen* **inocentada**",
+      "pregunta": "¿Inocentada o consejo real?",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/dia-de-los-santos-inocentes-mitos-de-crianza-que-parecen-ino/pexels-28074091.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "21zere",
+        "url": "https://www.pexels.com/photo/a-family-of-three-women-and-one-man-in-white-28074091/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Te lo dijeron* **con cariño**",
+      "bajada": "No cediste por tonta. Cediste por cansancio.",
+      "cuerpo": "Llegó tu mamá, vio el ombligo del bebé y sacó una moneda. Y tú, a tres semanas del parto y durmiendo por tramos, no tenías energía para discutir. Todos hemos cedido en algún momento. Estos consejos no vienen de mala fe: vienen de generaciones que hicieron lo que pudieron con lo que sabían.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "silver coin"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "Fiebre alta no es dentición.",
+      "cuerpo": "Los dientes no dan fiebre alta. Pueden traer baba, encías molestas, mal humor y, a lo mucho, unas décimas de temperatura. Si tu bebé trae 38.5, lo que tiene no es un colmillo: es algo más que hay que revisar. Culpar a los dientes nada más retrasa encontrar la causa real.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "baby tooth"
+      },
+      "fuente": "AAP · Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Es que el pecho* **se le enfrió\"**",
+      "bajada": "La leche no se enfría por dentro.",
+      "cuerpo": "La leche sale a temperatura del cuerpo, siempre, aunque afuera estén a cinco grados y aunque hayas salido sin suéter. No se enfría adentro ni se corta por un susto. El cólico del lactante tiene que ver con un intestino que apenas está aprendiendo a trabajar, no con la temperatura de la leche.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "baby bottle with snowflake"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Por qué* **sí importa**",
+      "bajada": "Cada mito tapa una pregunta mejor.",
+      "cuerpo": "El problema no es la creencia: es lo que se deja de hacer. La moneda irrita la piel y la puede infectar, y la hernia umbilical casi siempre cierra sola con el tiempo. Y antes de los 6 meses solo va leche: las infusiones la desplazan y no todas las hierbas son inocuas.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "star anise pods"
+      },
+      "fuente": "OMS · KidsHealth · AAP"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cinco inocentadas que **seguimos creyendo**",
+      "puntos": [
+        "→ **La moneda en el ombligo:** no acelera nada. Irrita la piel y la puede infectar; la hernia umbilical suele cerrar sola.",
+        "→ **Los dientes dan fiebre alta:** dan baba, encías molestas y mal humor. La fiebre alta siempre tiene otra causa.",
+        "→ **El pecho frío da cólico:** la leche sale tibia siempre. El cólico es un intestino inmaduro, no la temperatura.",
+        "→ **El agua de anís para el cólico:** antes de los 6 meses solo leche. Hay anís que no es seguro para bebés.",
+        "→ **El bebé gordito está más sano:** lo sano es que crezca en su curva, no que se vea relleno."
+      ],
+      "fuente": "AAP · OMS · KidsHealth"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*No era broma.* **Era cariño**",
+      "bajada": "Se puede agradecer un consejo y no seguirlo.",
+      "cuerpo": "Tu mamá, tu suegra y tu vecina no te dijeron eso para hacerte daño. Te lo dijeron porque a ellas se lo dijeron. Hoy sabemos más, y saber más no es faltarle al respeto a nadie: es cuidar a tu bebé con información y no con culpa. Mándaselo a quien te lo dijo.",
+      "visual": {
+        "clase": "icono",
+        "slug": "speech-bubble",
+        "iconoSugerido": "speech bubble with heart"
+      }
+    }
+  ]
+}
