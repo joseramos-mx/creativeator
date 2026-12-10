@@ -455,6 +455,25 @@
   "fecha": "2026-10-22"
  },
  {
+  "slug": "baby-tooth",
+  "nombre": "baby tooth",
+  "etiquetas": [
+   "baby",
+   "tooth",
+   "bebe",
+   "nino",
+   "recien-nacido"
+  ],
+  "color": "#7491B2",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 889256,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "baby tooth",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "bare-crib-mattress-with-fitted-sheet",
   "nombre": "bare crib mattress with fitted sheet",
   "etiquetas": [
