@@ -49,6 +49,7 @@
       "cuerpo": "La AAP sugiere sostener lo más posible las rutinas de sueño y de comida durante las fiestas. No porque la Navidad sea un problema, sino porque un niño cansado no disfruta nada: ni la cena, ni los regalos, ni a la abuela que vino de lejos a verlo.",
       "visual": {
         "clase": "icono",
+        "slug": "alarm-clock-with-christmas-bauble",
         "iconoSugerido": "alarm clock with christmas bauble"
       },
       "fuente": "American Academy of Pediatrics (AAP)"
