@@ -74,6 +74,7 @@
       "cuerpo": "La cena está llena de cosas del tamaño exacto de la vía aérea de un niño: nueces, pistaches, uvas enteras, trozos de bacalao con espinas, huesitos de pollo. Antes de los 4 años los molares todavía no muelen bien, y en Nochebuena los niños comen caminando, entre primos y ruido.",
       "visual": {
         "clase": "icono",
+        "slug": "grapes-and-mixed-nuts",
         "iconoSugerido": "grapes and mixed nuts"
       },
       "fuente": "AAP"
