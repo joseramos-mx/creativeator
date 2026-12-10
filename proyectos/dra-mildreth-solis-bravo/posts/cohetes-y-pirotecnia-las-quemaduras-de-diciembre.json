@@ -95,6 +95,7 @@
       "cuerpo": "Agua corriente fresca sobre la quemadura, de 10 a 20 minutos. Nada de pasta de dientes, mantequilla ni hielo. No revientes las ampollas. Cubre con una tela limpia y seca. Si fue en ojos, manos, cara o genitales, se valora siempre, aunque se vea pequeña.",
       "visual": {
         "clase": "icono",
+        "slug": "faucet-with-running-water",
         "iconoSugerido": "faucet with running water"
       },
       "fuente": "Mayo Clinic"
