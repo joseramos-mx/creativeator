@@ -96,6 +96,7 @@
       "cuerpo": "Gracias por cada consulta, cada duda a media noche y cada familia que confió este año. Si algo vale la pena para 2027, no es un propósito gigante: es una revisión de control en enero. Una visita y te quitas el pendiente de todo el año. Guarda esto donde lo vuelvas a ver.",
       "visual": {
         "clase": "icono",
+        "slug": "january-calendar-page-with-a-circled-date",
         "iconoSugerido": "january calendar page with a circled date"
       }
     }
