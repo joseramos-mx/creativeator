@@ -1,0 +1,96 @@
+{
+  "slug": "tu-navidad-no-tiene-que-ser-perfecta",
+  "tema": "Tu Navidad no tiene que ser perfecta",
+  "creado": "2026-12-23",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Tu Navidad no tiene que ser perfecta 🎄\n\nFaltan días para Nochebuena y ya traes la lista en la cabeza: el menú, la ropa, los regalos envueltos, la foto con todos. Y en medio de esa lista hay un bebé que a las ocho de la noche ya no puede más, y una parte de ti que se siente mal por querer irse temprano. Esta Navidad no tiene que salir perfecta para que valga.\n\n😴 La rutina pesa más que el horario: sostener lo más posible el sueño y las comidas durante las fiestas no es rigidez, es que un niño cansado no disfruta ni la cena ni los regalos ni a la abuela que vino de lejos (AAP).\n\n🧠 Lo que se te va de las manos: los niños pequeños leen el tono, la prisa y la cara antes que las palabras. Si la noche se trata de que todo salga impecable, la pasas de pie resolviendo, y eso es lo que se les queda (KidsHealth).\n\n✔️ Lo que sí puedes hacer: que cene a su hora, dejar lista una recámara con luz baja, tomar la foto a las seis y no a las once, quedarte con una tradición en vez de diez y repartir la cocina. Ninguno de esos permisos necesita que alguien te lo apruebe.\n\n💙 Si el 24 tu bebé se duerme a las nueve, no arruinaste nada. Si no hubo foto, no arruinaste nada. Nadie crece acordándose del mantel: se acuerdan de que los cargaron y de que mamá estaba tranquila. No estás sola en esto, lo estamos haciendo todas al mismo tiempo.\n\n💬 Te leo abajo: ¿qué es lo que más quieres que tus hijos recuerden de esta Navidad? Dímelo en una línea, aunque sea algo chiquito. Voy a contestar todos los comentarios, y leer el de otra mamá a veces baja más la ansiedad que cualquier dato.\n\n🔖 Guarda la última lámina para el 24 en la noche, cuando alguien te diga que lo despiertes para la foto. Y mándasela a la mamá que ya lleva una semana cocinando y durmiendo mal: hoy le sirve más que a nadie.\n\nFeliz Navidad, de verdad. Tranquila también es suficiente. 🤍",
+  "pilar": "conexión emocional",
+  "objetivo": "comentar",
+  "nota": "5 láminas. Mensaje emocional antes de Nochebuena. Los niños no recuerdan la mesa perfecta, recuerdan a mamá tranquila. Está bien que el bebé no aguante la cena, que se duerma a las 9, que no haya foto perfecta. Pregunta: ¿qué es lo que más quieres que tus hijos recuerden de esta Navidad? Sin CTA comercial.",
+  "hashtags": [
+    "#NavidadEnCalma",
+    "#CrianzaSinCulpa",
+    "#SueñoInfantil",
+    "#MaternidadReal",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Tu Navidad* **no tiene**\nque ser perfecta",
+      "pregunta": "LO QUE SÍ RECUERDAN",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/tu-navidad-no-tiene-que-ser-perfecta/pexels-35281496.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Muammar Jefri",
+        "url": "https://www.pexels.com/photo/mother-and-baby-celebrating-christmas-indoors-35281496/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Nada más* **que aguante\nla cena\"**",
+      "bajada": "Todos hemos querido estirar esa noche.",
+      "cuerpo": "Son las ocho y el bebé ya está fundido. Tú llevas desde las tres en la cocina. Falta la foto, falta el brindis, falta que los primos lo vean despierto. Y una parte de ti ya sabe que si lo estiras una hora más, se desmorona. Eso le ha pasado a todas.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "christmas dinner table with plates"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "La rutina pesa más que el horario.",
+      "cuerpo": "La AAP sugiere sostener lo más posible las rutinas de sueño y de comida durante las fiestas. No porque la Navidad sea un problema, sino porque un niño cansado no disfruta nada: ni la cena, ni los regalos, ni a la abuela que vino de lejos a verlo.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "alarm clock with christmas bauble"
+      },
+      "fuente": "American Academy of Pediatrics (AAP)"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Es un día,* **no pasa nada\"**",
+      "bajada": "Pasa, y no es culpa de nadie.",
+      "cuerpo": "Es verdad: una desvelada no arruina a nadie. Lo que no es verdad es que el niño la lleve igual que tú. Un peque no compensa el sueño perdido con café ni con ganas: lo compensa con berrinche y con un día siguiente largo. Si se duerme a las nueve, la Navidad igual pasó.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "christmas pajamas and teddy bear"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que se te **va de\nlas manos**",
+      "bajada": "Tu hijo te lee antes de entenderte.",
+      "cuerpo": "Cuando la noche se trata de que todo salga perfecto, pasas la cena de pie, resolviendo. Los niños pequeños leen el tono, la prisa y la cara antes que las palabras. Lo que se les queda no es el platillo que tardó cuatro horas: es si estabas disponible o estabas corriendo.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "tangled christmas lights"
+      },
+      "fuente": "KidsHealth"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cinco permisos para **esta\nNavidad**",
+      "puntos": [
+        "→ **Que cene a su hora.** Dale de cenar temprano y que esté en la mesa un rato, no la noche completa.",
+        "→ **Un lugar listo para dormir.** Una recámara con luz baja y su cobija: se duerme ahí y la fiesta sigue.",
+        "→ **La foto, antes.** Tómala a las seis, con todos despiertos, no a las once con el niño llorando.",
+        "→ **Una tradición, no diez.** Quédate con la que de verdad te gusta y suelta el resto sin pedir perdón.",
+        "→ **Reparte la cocina.** No tiene que salir todo de tus manos para que cuente como tuyo."
+      ]
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Lo que de verdad* **se\nrecuerda**",
+      "bajada": "Guarda esta lámina para el 24 en la noche.",
+      "cuerpo": "Nadie crece acordándose del mantel. Se acuerdan de que los cargaron, de que hubo risas, de que mamá estaba ahí y no apurada. Tu Navidad puede ser a las ocho, en pijama y con la mitad del menú que imaginabas. Eso también cuenta como Navidad.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "christmas star ornament"
+      }
+    }
+  ]
+}
