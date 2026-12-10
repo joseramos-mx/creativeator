@@ -62,6 +62,7 @@
       "cuerpo": "El rompope y el ponche con piquete llevan alcohol, aunque la taza esté humeante y llena de fruta. No hay cantidad segura de alcohol para un niño: su hígado es chico y tarda mucho más en procesarlo. No es que estés exagerando. Es que su cuerpo no tiene cómo.",
       "visual": {
         "clase": "icono",
+        "slug": "mug-of-hot-fruit-punch-with-cinnamon-stick",
         "iconoSugerido": "mug of hot fruit punch with cinnamon stick"
       },
       "fuente": "AAP"
