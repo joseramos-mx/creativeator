@@ -2436,6 +2436,26 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "small-bowl-of-soup-with-spoon",
+  "nombre": "small bowl of soup with spoon",
+  "etiquetas": [
+   "small",
+   "bowl",
+   "of",
+   "soup",
+   "with",
+   "spoon"
+  ],
+  "color": "#2B5459",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 906472,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "small bowl of soup with spoon",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "small-christmas-dinner-plate-with-baby-portions",
   "nombre": "small christmas dinner plate with baby portions",
   "etiquetas": [
