@@ -805,6 +805,29 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "clean-folded-diaper-with-small-clock",
+  "nombre": "clean folded diaper with small clock",
+  "etiquetas": [
+   "clean",
+   "folded",
+   "diaper",
+   "with",
+   "small",
+   "clock",
+   "reloj",
+   "tiempo",
+   "horas"
+  ],
+  "color": "#8DBBE8",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 814735,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "clean folded diaper with small clock",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "closed-house-window",
   "nombre": "closed house window",
   "etiquetas": [
