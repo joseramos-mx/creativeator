@@ -50,6 +50,7 @@
       "cuerpo": "En la mayoría de los niños con vómito y diarrea, la rehidratación oral es el manejo de primera línea: repone agua y sales en la proporción exacta que el intestino sí absorbe. El suero no corta la diarrea, nunca fue su trabajo. Su trabajo es evitar que tu hijo se deshidrate mientras el cuerpo se repone.",
       "visual": {
         "clase": "icono",
+        "slug": "oral-rehydration-salts-sachet-with-glass",
         "iconoSugerido": "oral rehydration salts sachet with glass"
       },
       "fuente": "AAP · OMS"
