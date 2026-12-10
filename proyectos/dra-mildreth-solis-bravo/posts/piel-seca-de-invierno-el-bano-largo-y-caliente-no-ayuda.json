@@ -50,6 +50,7 @@
       "cuerpo": "La recomendación es sencilla: baño corto, agua tibia —no caliente— y crema espesa en los primeros minutos después de secar, cuando la piel todavía está húmeda. Así el agua se queda adentro en vez de evaporarse. El orden importa: la misma crema media hora después rinde mucho menos.",
       "visual": {
         "clase": "icono",
+        "slug": "timer-clock-with-water-droplet",
         "iconoSugerido": "timer clock with water droplet"
       },
       "fuente": "AAP · Mayo Clinic"
