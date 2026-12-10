@@ -70,6 +70,7 @@
       "cuerpo": "En vacaciones los niños no se enferman de cosas raras. Se enferman de calor, de comida distinta, de dormir mal y de horarios nuevos: diarrea, vómito, fiebre, mocos. Casi todo se maneja en casa con hidratación. El suero oral es el que más se usa y el que nadie empaca.",
       "visual": {
         "clase": "icono",
+        "slug": "oral-rehydration-salts-sachet-with-glass-of-water",
         "iconoSugerido": "oral rehydration salts sachet with glass of water"
       },
       "fuente": "OMS"
