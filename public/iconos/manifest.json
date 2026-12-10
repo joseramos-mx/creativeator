@@ -787,6 +787,25 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "christmas-tree-with-gift-boxes",
+  "nombre": "christmas tree with gift boxes",
+  "etiquetas": [
+   "christmas",
+   "tree",
+   "with",
+   "gift",
+   "boxes"
+  ],
+  "color": "#318F70",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 814041,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "christmas tree with gift boxes",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "classroom-desk-and-chair",
   "nombre": "classroom desk and chair",
   "etiquetas": [
