@@ -2305,6 +2305,25 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "red-lipstick-kiss-mark-stamp",
+  "nombre": "red lipstick kiss mark stamp",
+  "etiquetas": [
+   "red",
+   "lipstick",
+   "kiss",
+   "mark",
+   "stamp"
+  ],
+  "color": "#D64C4D",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 919210,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "red lipstick kiss mark stamp",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "rescue-inhaler",
   "nombre": "rescue inhaler",
   "etiquetas": [
