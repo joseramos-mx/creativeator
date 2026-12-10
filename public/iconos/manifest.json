@@ -2169,6 +2169,30 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "small-spoon-with-a-bite-of-food",
+  "nombre": "small spoon with a bite of food",
+  "etiquetas": [
+   "small",
+   "spoon",
+   "with",
+   "a",
+   "bite",
+   "of",
+   "food",
+   "comida",
+   "alimento",
+   "dieta"
+  ],
+  "color": "#C9CCD0",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 406683,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "small spoon with a bite of food",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "smartphone-with-shopping-cart-full-of-toy-boxes",
   "nombre": "smartphone with shopping cart full of toy boxes",
   "etiquetas": [
