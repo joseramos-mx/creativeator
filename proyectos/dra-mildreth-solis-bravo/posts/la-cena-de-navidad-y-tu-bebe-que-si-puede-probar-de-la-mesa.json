@@ -50,6 +50,7 @@
       "cuerpo": "La miel puede traer esporas que causan botulismo infantil: el intestino del bebé menor de un año todavía no sabe defenderse de ellas. Y el riñón tampoco maneja bien la sal añadida. Eso deja fuera el buñuelo con miel y el pavo del platón, que viene salado y condimentado.",
       "visual": {
         "clase": "icono",
+        "slug": "honey-jar-with-wooden-dipper",
         "iconoSugerido": "honey jar with wooden dipper"
       },
       "fuente": "AAP · KidsHealth"
