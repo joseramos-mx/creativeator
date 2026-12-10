@@ -2012,6 +2012,23 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "small-paper-firecracker",
+  "nombre": "small paper firecracker",
+  "etiquetas": [
+   "small",
+   "paper",
+   "firecracker"
+  ],
+  "color": "#912825",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 885308,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "small paper firecracker",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "smartphone-with-shopping-cart-full-of-toy-boxes",
   "nombre": "smartphone with shopping cart full of toy boxes",
   "etiquetas": [
