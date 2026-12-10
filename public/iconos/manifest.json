@@ -809,6 +809,25 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "christmas-pajamas-and-teddy-bear",
+  "nombre": "christmas pajamas and teddy bear",
+  "etiquetas": [
+   "christmas",
+   "pajamas",
+   "and",
+   "teddy",
+   "bear"
+  ],
+  "color": "#90512F",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1168951,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "christmas pajamas and teddy bear",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "christmas-tree-with-gift-boxes",
   "nombre": "christmas tree with gift boxes",
   "etiquetas": [
