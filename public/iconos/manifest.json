@@ -1204,6 +1204,24 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "grapes-and-mixed-nuts",
+  "nombre": "grapes and mixed nuts",
+  "etiquetas": [
+   "grapes",
+   "and",
+   "mixed",
+   "nuts"
+  ],
+  "color": "#398E85",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1213972,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "grapes and mixed nuts",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "grouped-raised-bumps-on-arm-skin",
   "nombre": "grouped raised bumps on arm skin",
   "etiquetas": [
