@@ -1137,6 +1137,26 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "folded-baby-pajamas",
+  "nombre": "folded baby pajamas",
+  "etiquetas": [
+   "folded",
+   "baby",
+   "pajamas",
+   "bebe",
+   "nino",
+   "recien-nacido"
+  ],
+  "color": "#AFCEE9",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 905647,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "folded baby pajamas",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "folded-wool-scarf-3d-render",
   "nombre": "folded wool scarf 3D render",
   "etiquetas": [
