@@ -98,6 +98,7 @@
       "cuerpo": "Si te lo llevas en una frase: boca arriba, colchón firme, cuna vacía y una capa más que tú. Para saber si tiene frío, tócale la nuca o el pecho: tibio y seco está bien, sudado es que sobra ropa. Las manos frías no cuentan, casi siempre están frías.",
       "visual": {
         "clase": "icono",
+        "slug": "folded-baby-pajamas",
         "iconoSugerido": "folded baby pajamas"
       },
       "fuente": "AAP · KidsHealth"
