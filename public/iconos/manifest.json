@@ -2059,6 +2059,26 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "pharmacy-cross-sign",
+  "nombre": "pharmacy cross sign",
+  "etiquetas": [
+   "pharmacy",
+   "cross",
+   "sign",
+   "tache",
+   "no",
+   "incorrecto"
+  ],
+  "color": "#4D925A",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1015952,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "pharmacy cross sign",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "pinched-drinking-straw",
   "nombre": "pinched drinking straw",
   "etiquetas": [
