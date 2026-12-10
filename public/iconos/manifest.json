@@ -996,6 +996,27 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "faucet-with-running-water",
+  "nombre": "faucet with running water",
+  "etiquetas": [
+   "faucet",
+   "with",
+   "running",
+   "water",
+   "agua",
+   "hidratacion",
+   "bano"
+  ],
+  "color": "#6C92CC",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 789008,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "faucet with running water",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "fingernail",
   "nombre": "fingernail",
   "etiquetas": [
