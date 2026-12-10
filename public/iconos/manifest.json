@@ -2007,6 +2007,23 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "plush-teddy-bear",
+  "nombre": "plush teddy bear",
+  "etiquetas": [
+   "plush",
+   "teddy",
+   "bear"
+  ],
+  "color": "#CC8F50",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 911662,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "plush teddy bear",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "popsicle",
   "nombre": "popsicle",
   "etiquetas": [
