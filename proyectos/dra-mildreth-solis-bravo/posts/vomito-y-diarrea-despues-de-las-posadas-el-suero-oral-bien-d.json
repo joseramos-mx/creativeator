@@ -98,6 +98,7 @@
       "cuerpo": "Pide valoración si ves boca y lengua secas, llanto sin lágrimas, pañal seco varias horas o muy poca pipí, decaimiento que no mejora entre vómitos, sangre en las evacuaciones o si no tolera ni las cucharaditas. En menores de seis meses no esperes a juntar señales: que lo valoren antes.",
       "visual": {
         "clase": "icono",
+        "slug": "clean-folded-diaper-with-small-clock",
         "iconoSugerido": "clean folded diaper with small clock"
       },
       "fuente": "KidsHealth · AAP"
