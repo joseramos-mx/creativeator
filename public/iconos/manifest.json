@@ -2886,6 +2886,23 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "star-anise-pods",
+  "nombre": "star anise pods",
+  "etiquetas": [
+   "star",
+   "anise",
+   "pods"
+  ],
+  "color": "#B4522B",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 953031,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "star anise pods",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "stopwatch",
   "nombre": "stopwatch",
   "etiquetas": [
