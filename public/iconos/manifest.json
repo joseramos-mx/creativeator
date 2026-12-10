@@ -828,6 +828,23 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "christmas-star-ornament",
+  "nombre": "christmas star ornament",
+  "etiquetas": [
+   "christmas",
+   "star",
+   "ornament"
+  ],
+  "color": "#E4C378",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 819681,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "christmas star ornament",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "christmas-tree-with-gift-boxes",
   "nombre": "christmas tree with gift boxes",
   "etiquetas": [
