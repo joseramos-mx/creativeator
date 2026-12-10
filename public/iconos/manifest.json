@@ -2613,6 +2613,26 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "sports-drink-bottle-and-soda-can",
+  "nombre": "sports drink bottle and soda can",
+  "etiquetas": [
+   "sports",
+   "drink",
+   "bottle",
+   "and",
+   "soda",
+   "can"
+  ],
+  "color": "#D98736",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1008537,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "sports drink bottle and soda can",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "stack-of-folded-blankets",
   "nombre": "stack of folded blankets",
   "etiquetas": [
