@@ -415,6 +415,27 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "baby-bottle-with-snowflake",
+  "nombre": "baby bottle with snowflake",
+  "etiquetas": [
+   "baby",
+   "bottle",
+   "with",
+   "snowflake",
+   "bebe",
+   "nino",
+   "recien-nacido"
+  ],
+  "color": "#54AACD",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 727970,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "baby bottle with snowflake",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "baby-crib",
   "nombre": "baby crib",
   "etiquetas": [
