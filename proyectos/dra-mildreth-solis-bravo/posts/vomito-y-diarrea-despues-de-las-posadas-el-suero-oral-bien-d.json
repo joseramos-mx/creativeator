@@ -39,6 +39,7 @@
       "cuerpo": "Tamales, ponche, buñuelos, el refresco del tío y la bolsa de la piñata. A las dos de la mañana vomitó la cama y tú llevas tres cambios de sábanas. Pasa en todas las casas de diciembre. No hiciste nada mal: esto es gastroenteritis de temporada y casi siempre se maneja en casa.",
       "visual": {
         "clase": "icono",
+        "slug": "pinata",
         "iconoSugerido": "pinata"
       }
     },
