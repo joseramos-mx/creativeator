@@ -1786,6 +1786,26 @@
   "fecha": "2026-10-08"
  },
  {
+  "slug": "kids-eyeglasses-next-to-a-toothbrush",
+  "nombre": "kids eyeglasses next to a toothbrush",
+  "etiquetas": [
+   "kids",
+   "eyeglasses",
+   "next",
+   "to",
+   "a",
+   "toothbrush"
+  ],
+  "color": "#2FADAF",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 440330,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "kids eyeglasses next to a toothbrush",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "kitchen-timer",
   "nombre": "kitchen timer",
   "etiquetas": [
