@@ -71,6 +71,7 @@
       "cuerpo": "La piel de un niño es más delgada que la tuya. Con el mismo calor y menos segundos, la quemadura llega más hondo. Y lo primero que alcanza son las manos y la cara, donde una cicatriz puede limitar el movimiento o la vista. Lo que iba a ser una noche se vuelve semanas de curaciones.",
       "visual": {
         "clase": "icono",
+        "slug": "rolled-gauze-bandage",
         "iconoSugerido": "rolled gauze bandage"
       },
       "fuente": "StatPearls"
