@@ -2019,10 +2019,10 @@
    "paper",
    "firecracker"
   ],
-  "color": "#912825",
+  "color": "#6D0B18",
   "w": 1024,
   "h": 1024,
-  "bytes": 885308,
+  "bytes": 966415,
   "origen": "generado",
   "proveedor": "gemini-3.1-flash-image",
   "prompt": "small paper firecracker",
