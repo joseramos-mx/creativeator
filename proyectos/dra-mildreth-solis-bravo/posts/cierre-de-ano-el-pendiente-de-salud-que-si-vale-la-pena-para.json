@@ -50,6 +50,7 @@
       "cuerpo": "El control del niño sano no depende de que haya síntomas. La AAP recomienda varias visitas de control durante los primeros dos años y al menos una cada año a partir de los 3. Ahí se mide, se pesa, se revisa el desarrollo y se ponen al día las vacunas.",
       "visual": {
         "clase": "icono",
+        "slug": "height-measuring-ruler-for-kids",
         "iconoSugerido": "height measuring ruler for kids"
       },
       "fuente": "AAP (Bright Futures)"
