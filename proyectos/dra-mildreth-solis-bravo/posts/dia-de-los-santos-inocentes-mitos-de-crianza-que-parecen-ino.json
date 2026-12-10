@@ -50,6 +50,7 @@
       "cuerpo": "Los dientes no dan fiebre alta. Pueden traer baba, encías molestas, mal humor y, a lo mucho, unas décimas de temperatura. Si tu bebé trae 38.5, lo que tiene no es un colmillo: es algo más que hay que revisar. Culpar a los dientes nada más retrasa encontrar la causa real.",
       "visual": {
         "clase": "icono",
+        "slug": "baby-tooth",
         "iconoSugerido": "baby tooth"
       },
       "fuente": "AAP · Mayo Clinic"
