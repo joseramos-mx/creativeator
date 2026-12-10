@@ -2126,6 +2126,21 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "pinata",
+  "nombre": "pinata",
+  "etiquetas": [
+   "pinata"
+  ],
+  "color": "#F7B373",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1014850,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "pinata",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "pinched-drinking-straw",
   "nombre": "pinched drinking straw",
   "etiquetas": [
