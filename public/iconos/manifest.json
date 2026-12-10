@@ -416,6 +416,26 @@
   "fecha": "2026-10-22"
  },
  {
+  "slug": "bare-crib-mattress-with-fitted-sheet",
+  "nombre": "bare crib mattress with fitted sheet",
+  "etiquetas": [
+   "bare",
+   "crib",
+   "mattress",
+   "with",
+   "fitted",
+   "sheet"
+  ],
+  "color": "#90B7D0",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 480508,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "bare crib mattress with fitted sheet",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "bathtub-with-faucet-and-rubber-duck",
   "nombre": "bathtub with faucet and rubber duck",
   "etiquetas": [
