@@ -50,6 +50,7 @@
       "cuerpo": "Un bebé de menos de 3 meses todavía está estrenando defensas. Sus primeras vacunas empiezan a los 2 meses y la de influenza no entra hasta los 6. Mientras tanto, quien lo protege es la gente de alrededor: manos lavadas, adultos al día con sus vacunas y menos cambios de brazos.",
       "visual": {
         "clase": "icono",
+        "slug": "vaccination-record-card-booklet",
         "iconoSugerido": "vaccination record card booklet"
       },
       "fuente": "AAP · Esquema Nacional de Vacunación de México"
