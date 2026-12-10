@@ -192,6 +192,23 @@
   "bytes": 800106
  },
  {
+  "slug": "airplane-taking-off",
+  "nombre": "airplane taking off",
+  "etiquetas": [
+   "airplane",
+   "taking",
+   "off"
+  ],
+  "color": "#435B90",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 667125,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "airplane taking off",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "alarm-clock-showing-3-am",
   "nombre": "alarm clock showing 3 am",
   "etiquetas": [
