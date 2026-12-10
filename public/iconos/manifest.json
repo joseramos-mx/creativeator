@@ -1315,6 +1315,25 @@
   "fecha": "2026-09-07"
  },
  {
+  "slug": "honey-jar-with-wooden-dipper",
+  "nombre": "honey jar with wooden dipper",
+  "etiquetas": [
+   "honey",
+   "jar",
+   "with",
+   "wooden",
+   "dipper"
+  ],
+  "color": "#B16F19",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1047928,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "honey jar with wooden dipper",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "hoop-earring",
   "nombre": "hoop earring",
   "etiquetas": [
