@@ -74,6 +74,7 @@
       "cuerpo": "Antes del año, el bebé no puede retirar solo lo que le cubre la cara. Si una cobija se le sube o un peluche le queda pegado a la nariz, no se mueve, no grita, no te avisa. Por eso el riesgo no está en el frío: está en lo suelto.",
       "visual": {
         "clase": "icono",
+        "slug": "plush-teddy-bear",
         "iconoSugerido": "plush teddy bear"
       },
       "fuente": "AAP"
