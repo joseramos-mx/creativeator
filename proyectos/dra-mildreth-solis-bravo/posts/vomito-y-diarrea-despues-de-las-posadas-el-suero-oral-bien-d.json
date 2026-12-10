@@ -62,6 +62,7 @@
       "cuerpo": "El refresco sin gas, el jugo y las bebidas de deportistas traen mucha azúcar y muy poca sal. Esa azúcar jala agua hacia el intestino y puede dejar las evacuaciones todavía más aguadas. No son veneno. Simplemente no están hechas para rehidratar a un niño enfermo. El suero oral sí.",
       "visual": {
         "clase": "icono",
+        "slug": "sports-drink-bottle-and-soda-can",
         "iconoSugerido": "sports drink bottle and soda can"
       },
       "fuente": "Mayo Clinic · AAP"
