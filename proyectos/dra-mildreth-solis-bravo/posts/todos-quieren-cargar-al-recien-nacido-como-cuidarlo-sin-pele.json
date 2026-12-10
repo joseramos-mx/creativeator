@@ -39,6 +39,7 @@
       "cuerpo": "Llega la cena y el bebé empieza a pasar de brazo en brazo. Tu suegra, tu tía, el primo que llegó tosiendo. Tú quieres decir algo y no sabes cómo, porque nadie quiere ser la mamá exagerada en su propia sala. Todas hemos dejado pasar ese momento con tal de no incomodar.",
       "visual": {
         "clase": "icono",
+        "slug": "christmas-tree-with-gift-boxes",
         "iconoSugerido": "christmas tree with gift boxes"
       }
     },
