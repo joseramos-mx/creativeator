@@ -1766,6 +1766,30 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "january-calendar-page-with-a-circled-date",
+  "nombre": "january calendar page with a circled date",
+  "etiquetas": [
+   "january",
+   "calendar",
+   "page",
+   "with",
+   "a",
+   "circled",
+   "date",
+   "calendario",
+   "cita",
+   "fecha"
+  ],
+  "color": "#F6F1E8",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1155684,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "january calendar page with a circled date",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "jigsaw-puzzle-with-one-missing-piece",
   "nombre": "jigsaw puzzle with one missing piece",
   "etiquetas": [
