@@ -72,6 +72,7 @@
       "cuerpo": "Un niño que se rasca duerme peor, amanece de malas y se abre grietas chiquitas que arden con el agua. Súmale el frío de la calle y el aire seco de la calefacción o el calentón, y ahí están los labios y las mejillas partidas que ya conoces.",
       "visual": {
         "clase": "icono",
+        "slug": "lip-balm-tube-with-snowflake",
         "iconoSugerido": "lip balm tube with snowflake"
       },
       "fuente": "KidsHealth"
