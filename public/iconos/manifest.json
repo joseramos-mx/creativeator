@@ -2678,6 +2678,28 @@
   "fecha": "2026-12-10"
  },
  {
+  "slug": "soap-bar-with-bubbles",
+  "nombre": "soap bar with bubbles",
+  "etiquetas": [
+   "soap",
+   "bar",
+   "with",
+   "bubbles",
+   "jabon",
+   "lavado",
+   "higiene",
+   "manos"
+  ],
+  "color": "#FDC28C",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 825600,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "soap bar with bubbles",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "speech-bubble",
   "nombre": "speech bubble",
   "etiquetas": [
