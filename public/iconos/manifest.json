@@ -555,6 +555,33 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "calendar-page-with-jar-of-cream",
+  "nombre": "calendar page with jar of cream",
+  "etiquetas": [
+   "calendar",
+   "page",
+   "with",
+   "jar",
+   "of",
+   "cream",
+   "calendario",
+   "cita",
+   "fecha",
+   "crema",
+   "pomada",
+   "unguento",
+   "hidratante"
+  ],
+  "color": "#F2B38B",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1069967,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "calendar page with jar of cream",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "calendar-with-appointment-check",
   "nombre": "calendar with appointment check",
   "etiquetas": [
