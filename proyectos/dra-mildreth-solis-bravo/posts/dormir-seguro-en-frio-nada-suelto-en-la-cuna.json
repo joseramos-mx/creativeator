@@ -62,6 +62,7 @@
       "cuerpo": "El frío no provoca gripa: la provocan los virus, que circulan más en invierno porque pasamos más tiempo encerrados y juntos. Un bebé destapado no se enferma por estar destapado. Lo que sí puede pasar con una cobija suelta es que se le vaya a la cara mientras duerme.",
       "visual": {
         "clase": "icono",
+        "slug": "snowflake-on-window",
         "iconoSugerido": "snowflake on window"
       },
       "fuente": "KidsHealth"
