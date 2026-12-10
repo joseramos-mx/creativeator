@@ -2243,6 +2243,22 @@
   "bytes": 1370661
  },
  {
+  "slug": "party-pinata",
+  "nombre": "party piñata",
+  "etiquetas": [
+   "party",
+   "pinata"
+  ],
+  "color": "#CF4ECD",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1083636,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "party piñata",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "peanut-next-to-candy-wrapper-with-ingredient-label",
   "nombre": "peanut next to candy wrapper with ingredient label",
   "etiquetas": [
