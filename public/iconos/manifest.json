@@ -3211,6 +3211,27 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "vaccination-record-booklet-in-an-open-drawer",
+  "nombre": "vaccination record booklet in an open drawer",
+  "etiquetas": [
+   "vaccination",
+   "record",
+   "booklet",
+   "in",
+   "an",
+   "open",
+   "drawer"
+  ],
+  "color": "#8EABD4",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 705689,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "vaccination record booklet in an open drawer",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "vaccination-record-card-booklet",
   "nombre": "vaccination record card booklet",
   "etiquetas": [
