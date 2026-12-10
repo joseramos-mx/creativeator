@@ -2486,6 +2486,22 @@
   "bytes": 1277758
  },
  {
+  "slug": "silver-coin",
+  "nombre": "silver coin",
+  "etiquetas": [
+   "silver",
+   "coin"
+  ],
+  "color": "#C7CAD0",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 895178,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "silver coin",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "skin-layers-cross-section",
   "nombre": "skin layers cross section",
   "etiquetas": [
