@@ -1866,6 +1866,26 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "rolled-gauze-bandage",
+  "nombre": "rolled gauze bandage",
+  "etiquetas": [
+   "rolled",
+   "gauze",
+   "bandage",
+   "curita",
+   "venda",
+   "herida"
+  ],
+  "color": "#E7E3DC",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 715581,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "rolled gauze bandage",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "running-sneakers",
   "nombre": "running sneakers",
   "etiquetas": [
