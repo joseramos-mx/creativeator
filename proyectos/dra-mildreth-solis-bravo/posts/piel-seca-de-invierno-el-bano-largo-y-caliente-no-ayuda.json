@@ -1,0 +1,98 @@
+{
+  "slug": "piel-seca-de-invierno-el-bano-largo-y-caliente-no-ayuda",
+  "tema": "Piel seca de invierno: por qué el baño largo y caliente la empeora y qué hacer en su lugar",
+  "creado": "2026-12-11",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "El baño largo y caliente no la hidrata ❄️\n\nLlegó el frío a Durango y con él la piel seca de invierno: mejillas ásperas, labios partidos, piernitas que se ven como enharinadas. Y casi siempre empieza en el lugar más inocente de la rutina: el baño de la noche, largo y calientito, el único rato en que los dos están tranquilos. Nadie baña rápido en diciembre. No vengo a quitarte ese momento, vengo a ajustarlo tantito.\n\n🛁 El agua caliente se siente a gloria: el problema no es bañarlo, es que el agua muy caliente y veinte minutos adentro le quitan a la piel la capa de grasa que la protege del frío.\n\n💧 Lo que sí funciona: baño corto, agua tibia y crema espesa en los primeros minutos después de secar, con la piel todavía húmeda. Así el agua se queda adentro en vez de evaporarse (AAP, Mayo Clinic).\n\n🧼 \"Si no le tallo jabón, no queda limpio\": la piel no necesita quedar rechinando. Jabón suave y sin perfume solo donde hace falta —pañal, axilas, manos y pies—; el resto, agua tibia.\n\n👄 Por qué importa: la piel seca pica, y el que se rasca duerme peor y se abre grietas que arden con el agua. El frío de la calle más el aire seco del calentón terminan de partir labios y mejillas (KidsHealth).\n\n✔️ Y cuándo ya no es solo resequedad: parches que pican y se repiten en mejillas o pliegues de codos y rodillas, comezón que lo despierta, piel que no mejora en dos semanas de crema diaria. Eso puede ser dermatitis atópica y se valora en consulta (AAP, Cleveland Clinic).\n\n🔖 Guarda este post antes del baño de hoy. Esta es información que no se usa leyéndola: se usa a las ocho de la noche, con el niño ya desvestido y el agua corriendo. Tenlo guardado para revisar la lámina de los cinco ajustes esa misma noche, y otra vez la semana que entra cuando baje más la temperatura. Y mándaselo a la mamá que te dijo que a su bebé \"se le pone la cara como lija\" cada invierno: le va a servir más que cualquier recomendación de crema.\n\n💙 Si llevas todo el invierno bañándolo con agua bien caliente, no le hiciste daño: hacía frío y querías que no se enfriara. Todos hemos hecho eso. Se corrige hoy y la piel responde en días. No estás sola en esto.\n\n💬 ¿Dónde se le reseca más a tu peque en invierno: mejillas, labios, piernas o manos? Cuéntame abajo.\n\n📲 ¿Ya probaste baños cortos y crema diaria y aun así la piel sigue roja, áspera o le da comezón de noche? Eso se ve mejor en persona: agenda tu consulta en Durango por Doctoralia, el enlace está en la biografía, o escríbeme por WhatsApp si tienes duda de si ya toca valoración.",
+  "pilar": "temporada invernal",
+  "objetivo": "guardar",
+  "nota": "6 láminas. Baños cortos y tibios, jabón suave solo donde hace falta, crema emoliente en los primeros minutos después del baño. Labios y mejillas partidos por el frío. Cuándo la resequedad ya es dermatitis atópica y amerita valoración. Viene de los extras de reserva.",
+  "hashtags": [
+    "#DermatitisAtopica",
+    "#InviernoConNiños",
+    "#PediatriaParaMamas",
+    "#CuidadoDeLaPiel",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*El baño largo* **no la hidrata**",
+      "pregunta": "Piel seca de invierno",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/piel-seca-de-invierno-el-bano-largo-y-caliente-no-ayuda/pexels-16865225.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "ermias Tarekegn",
+        "url": "https://www.pexels.com/photo/baby-in-a-towel-16865225/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*El agua caliente* **se siente a gloria**",
+      "bajada": "Nadie baña rápido en diciembre, y está bien.",
+      "cuerpo": "Hace frío, el agua sale calientita y el baño es el único momento del día en que los dos están tranquilos. El problema no es bañarlo. Es que el agua muy caliente y veinte minutos adentro le quitan a la piel la capa de grasa que la protege.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "bathtub with faucet and rubber duck"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "Corto, tibio y crema antes de que se seque.",
+      "cuerpo": "La recomendación es sencilla: baño corto, agua tibia —no caliente— y crema espesa en los primeros minutos después de secar, cuando la piel todavía está húmeda. Así el agua se queda adentro en vez de evaporarse. El orden importa: la misma crema media hora después rinde mucho menos.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "timer clock with water droplet"
+      },
+      "fuente": "AAP · Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Si no le tallo jabón,* **no queda limpio\"**",
+      "bajada": "La piel limpia no necesita quedar rechinando.",
+      "cuerpo": "La piel tiene una grasa natural que funciona como impermeable. El jabón la disuelve y en invierno no se repone igual de rápido. Por eso el jabón va solo donde de verdad hace falta: área del pañal, axilas, manos y pies. El resto del cuerpo, agua tibia y ya.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "bar of soap with foam"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que la **resequedad arrastra**",
+      "bajada": "La piel seca pica, y la comezón despierta.",
+      "cuerpo": "Un niño que se rasca duerme peor, amanece de malas y se abre grietas chiquitas que arden con el agua. Súmale el frío de la calle y el aire seco de la calefacción o el calentón, y ahí están los labios y las mejillas partidas que ya conoces.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "lip balm tube with snowflake"
+      },
+      "fuente": "KidsHealth"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo bañarlo sin **resecarle la piel**",
+      "puntos": [
+        "→ **Corto y tibio.** Entre cinco y diez minutos, con agua que no empañe el espejo.",
+        "→ **Jabón solo donde hace falta.** Suave, sin perfume, en pañal, axilas, manos y pies.",
+        "→ **Secar a toquecitos.** Nada de tallar con la toalla; déjalo apenas húmedo.",
+        "→ **Crema en los primeros minutos.** Emoliente espeso, de pote o tubo, sobre la piel todavía húmeda.",
+        "→ **Labios y mejillas.** Bálsamo antes de salir al frío y otra vez al volver a casa."
+      ],
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuándo ya **no es solo piel seca**",
+      "bajada": "Esto no es alarma: es la señal de pedir cita.",
+      "cuerpo": "Si aparecen parches que pican y se repiten en mejillas o en los pliegues de codos y rodillas, si no mejora en dos semanas de crema diaria, si la comezón lo despierta de noche o la piel se agrieta y supura, puede tratarse de dermatitis atópica y conviene valorarla.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "calendar page with jar of cream"
+      },
+      "fuente": "AAP · Cleveland Clinic"
+    }
+  ]
+}
