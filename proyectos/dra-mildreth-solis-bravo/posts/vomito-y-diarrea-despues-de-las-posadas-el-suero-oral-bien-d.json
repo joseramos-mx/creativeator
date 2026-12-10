@@ -74,6 +74,7 @@
       "cuerpo": "Ayunar no descansa al intestino: lo deja sin material para repararse y estira los días de diarrea. El pecho o la fórmula siguen igual, a libre demanda, y se ofrecen más seguido. La comida normal se retoma en porciones chicas en cuanto acepte, aunque no se la acabe. Comer poquito es mejor que no comer.",
       "visual": {
         "clase": "icono",
+        "slug": "small-bowl-of-soup-with-spoon",
         "iconoSugerido": "small bowl of soup with spoon"
       },
       "fuente": "AAP · KidsHealth"
