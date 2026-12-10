@@ -39,6 +39,7 @@
       "cuerpo": "Diciembre llegó y la cartilla sigue en el cajón. La última vez que lo pesaron fue cuando se enfermó, en marzo. No es descuido: es que el año se te fue en trabajo, escuela, gripas y pendientes. A muchas nos pasa. Y se arregla con una cita, no con culpa.",
       "visual": {
         "clase": "icono",
+        "slug": "vaccination-record-booklet-in-an-open-drawer",
         "iconoSugerido": "vaccination record booklet in an open drawer"
       }
     },
