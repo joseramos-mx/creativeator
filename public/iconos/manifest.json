@@ -770,6 +770,24 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "classroom-desk-and-chair",
+  "nombre": "classroom desk and chair",
+  "etiquetas": [
+   "classroom",
+   "desk",
+   "and",
+   "chair"
+  ],
+  "color": "#8DA9D8",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 714668,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "classroom desk and chair",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "closed-house-window",
   "nombre": "closed house window",
   "etiquetas": [
