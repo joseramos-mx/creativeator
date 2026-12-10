@@ -2696,6 +2696,31 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "wall-calendar-with-check-marks",
+  "nombre": "wall calendar with check marks",
+  "etiquetas": [
+   "wall",
+   "calendar",
+   "with",
+   "check",
+   "marks",
+   "calendario",
+   "cita",
+   "fecha",
+   "palomita",
+   "correcto",
+   "si"
+  ],
+  "color": "#FAB65A",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 1315266,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "wall calendar with check marks",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "wooden-drawer-with-loose-papers",
   "nombre": "wooden drawer with loose papers",
   "etiquetas": [
