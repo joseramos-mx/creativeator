@@ -1,0 +1,101 @@
+{
+  "slug": "las-vacaciones-le-revolvieron-el-sueno-como-regresar-a-la-ru",
+  "tema": "Las vacaciones le revolvieron el sueño: cómo regresar a la rutina antes de enero (niños de 2 a 6 años)",
+  "creado": "2026-12-29",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Las posadas le movieron el sueño 😴\n\nSe durmió tarde en la posada, otra vez en la cena de la abuela y otra más porque los primos seguían despiertos. Nadie quiso ser el que cortara la fiesta y estuvo bien: eran vacaciones. El problema llega cuando la escuela o la guardería regresan y la rutina de sueño sigue corrida dos horas. La buena noticia es que se acomoda, pero no el domingo en la noche: se acomoda empezando una semana antes.\n\n😴 La ciencia dice: entre los 2 y los 6 años el cuerpo pide entre 10 y 13 horas de sueño al día, siestas incluidas. Es el tiempo que el cerebro usa para acomodar lo aprendido y regular el humor (AAP).\n\n🧠 \"Si se desvela, cae rendido\": pasa al revés. El niño que se pasa de cansado se activa en vez de apagarse, le cuesta más conciliar el sueño y muchas veces amanece más temprano y más irritable (KidsHealth).\n\n✔️ Por qué importa en enero: dormir poco casi nunca se ve como sueño. Se ve como berrinches, poca tolerancia, dificultad para poner atención y mañanas peleadas justo cuando empieza el ciclo (AAP).\n\n✔️ El plan de una semana: 15 minutos más temprano cada noche → luz de la mañana apenas despierta → cena ligera y temprana → pantallas fuera una hora antes → la misma rutina corta de tres o cuatro pasos, todos los días.\n\n💙 Si llevas tres semanas durmiendo a deshoras, no arruinaste nada. Las vacaciones son para eso. El horario se reacomoda con días, no con regaños, y tú tampoco dormiste bien: también cuentas.\n\n💬 ¿A qué hora se está durmiendo en tu casa estos días? Cuéntamelo abajo, sin maquillar la hora.\n\n🔖 Guarda este post hoy y ábrelo siete días antes del regreso a clases: ahí está el plan completo, noche por noche, para no improvisar el domingo a las once. Te va a servir otra vez en Semana Santa y en el verano, porque el guion es el mismo. Y mándaselo a la mamá del grupo que ya anda preguntando cómo le van a hacer en enero: le ahorras dos semanas de mañanas difíciles.\n\n📲 ¿Lleva meses durmiendo mal, ronca, despierta muchas veces o el horario no se acomoda aunque hagas todo esto? Eso ya se valora. Agenda tu consulta en Durango por Doctoralia, con el enlace en la biografía, o escríbeme por WhatsApp si tienes dudas de cómo armar la rutina. Atención presencial.",
+  "pilar": "crianza y cultura",
+  "objetivo": "guardar",
+  "nota": "6 láminas. Desvelos de posadas y fiestas. Regresar poco a poco, 15 minutos más temprano cada noche, a partir de una semana antes de la escuela o guardería. Luz de mañana, cena ligera, pantallas fuera una hora antes de dormir. No repetir el contenido de sueño infantil de bebés: aquí el foco es niños de 2 a 6 años.",
+  "hashtags": [
+    "#SueñoInfantil",
+    "#RegresoAClases",
+    "#PediatraParaMamás",
+    "#CrianzaSinCulpa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Las posadas* **le movieron el sueño**",
+      "pregunta": "Antes de volver a clases",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/las-vacaciones-le-revolvieron-el-sueno-como-regresar-a-la-ru/pexels-12788202.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Mizuno K",
+        "url": "https://www.pexels.com/photo/girl-in-bed-12788202/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "**CONFIESA**",
+      "bajada": "Nadie quiso ser el que cortara la fiesta.",
+      "cuerpo": "Se durmió a medianoche tres días seguidos. Entre la posada, la cena en casa de la abuela y los primos corriendo, cortar el festejo no era opción. Ahora pide dormir a las once y despierta de malas a las diez. No se te descompuso: se le corrió el horario.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "party piñata"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "Entre 2 y 6 años duerme más de lo que parece",
+      "cuerpo": "A esta edad el cuerpo pide entre 10 y 13 horas al día, siestas incluidas. No es un capricho de horario: es el tiempo que el cerebro usa para acomodar lo que aprendió y regular el humor. Dos semanas de desvelos no borran eso, solo lo corren de lugar.",
+      "visual": {
+        "clase": "icono",
+        "slug": "alarm-clock-showing-3-am",
+        "iconoSugerido": "alarm clock"
+      },
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Si se desvela,* **cae rendido\"**",
+      "bajada": "Suena lógico y pasa justo al revés.",
+      "cuerpo": "Cuando un niño se pasa de cansado, el cuerpo se activa en vez de apagarse: segundo aire, brincos en la cama, llanto por cualquier cosa. Por eso el que se durmió más tarde muchas veces amanece más temprano y más irritable. Acostarlo tarde no compra sueño, lo complica.",
+      "visual": {
+        "clase": "icono",
+        "slug": "small-bed-with-pillow",
+        "iconoSugerido": "pillow"
+      },
+      "fuente": "KidsHealth"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Por qué importa **en enero**",
+      "bajada": "Dormir poco casi nunca se ve como sueño.",
+      "cuerpo": "Se ve como berrinches, poca tolerancia, dificultad para poner atención y mañanas peleadas. Si el primer día de escuela o guardería lo agarra con el reloj corrido dos horas, las dos primeras semanas van a ser cuesta arriba para él y para ti. Mejor llegar con el horario ya acomodado.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "school backpack"
+      },
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "El plan de **una semana**",
+      "puntos": [
+        "→ **15 minutos más temprano** Cada noche adelanta la hora de dormir 15 minutos. En siete días recuperas casi dos horas sin pelear.",
+        "→ **Luz en la mañana** Ábrele la cortina y sácalo al patio al despertar. La luz temprana es la que reacomoda el reloj interno.",
+        "→ **Cena ligera y temprana** Una cena pesada a las diez deja al cuerpo trabajando cuando ya debería estar bajando el ritmo.",
+        "→ **Pantallas fuera una hora antes** La tele y la tablet retrasan el sueño. No es castigo: es darle al cerebro una hora para aterrizar.",
+        "→ **La misma rutina corta** Baño, pijama, cuento, luz apagada. Tres o cuatro pasos iguales siempre; el orden avisa mejor que el reloj."
+      ],
+      "fuente": "AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Empieza **una semana antes**",
+      "bajada": "No el domingo en la noche: siete días antes.",
+      "cuerpo": "Cuenta siete días hacia atrás desde el regreso a clases y arranca ahí. Adelanta 15 minutos cada noche, abre la cortina en la mañana y apaga pantallas una hora antes de dormir. Los primeros dos días cuestan; para el cuarto, el cuerpo ya te ayuda.",
+      "visual": {
+        "clase": "icono",
+        "slug": "3d-wall-calendar",
+        "iconoSugerido": "wall calendar"
+      }
+    }
+  ]
+}
