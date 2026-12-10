@@ -2986,6 +2986,24 @@
   "fecha": "2026-11-25"
  },
  {
+  "slug": "vaccination-record-card-booklet",
+  "nombre": "vaccination record card booklet",
+  "etiquetas": [
+   "vaccination",
+   "record",
+   "card",
+   "booklet"
+  ],
+  "color": "#57A5B4",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 765061,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "vaccination record card booklet",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "vaccine-vial",
   "nombre": "vaccine vial",
   "etiquetas": [
