@@ -1,0 +1,99 @@
+{
+  "slug": "vomito-y-diarrea-despues-de-las-posadas-el-suero-oral-bien-d",
+  "tema": "Vómito y diarrea después de las posadas: el suero oral bien dado",
+  "creado": "2026-12-21",
+  "estado": "borrador",
+  "paleta": "azul",
+  "copy": "Vómito y diarrea después de la posada ❄️\n\nLa noche que te cambia el fin de semana empieza igual en todas las casas: tamales, ponche, la bolsa de la piñata, y a las dos de la mañana tu hijo vomita la cama. Diciembre es temporada alta de gastroenteritis, y la diferencia entre pasarla en casa y terminar en urgencias casi nunca está en el medicamento: está en el suero oral bien dado. Esto es lo que necesitas tener claro antes de que pase.\n\n🎄 Comió de todo y nadie contó cuánto: no hiciste nada mal. La gastroenteritis de temporada es de lo más frecuente en estas semanas y en la mayoría de los niños se maneja en casa.\n\n✔️ Qué dice la evidencia: la rehidratación oral es el manejo de primera línea. El suero no corta la diarrea, evita que tu hijo se deshidrate mientras el cuerpo se repone (AAP, OMS).\n\n🥤 \"Mejor un refresco sin gas\": el refresco, el jugo y las bebidas de deportistas traen mucha azúcar y muy poca sal; esa azúcar jala agua al intestino y puede dejar las evacuaciones más aguadas (Mayo Clinic).\n\n🥑 Dejar de comer alarga la diarrea: el ayuno no descansa al intestino, lo deja sin material para repararse. Pecho o fórmula a libre demanda y comida normal en porciones chicas en cuanto acepte (AAP, KidsHealth).\n\n💧 La técnica: cucharadita cada pocos minutos, no el vaso completo. Si vomita, esperas unos minutos y retomas. Suspender el suero es justo lo que lleva a la deshidratación (OMS).\n\n🌡️ Motivo de consulta: boca y lengua secas, llanto sin lágrimas, pañal seco por horas, decaimiento que no mejora entre vómitos, sangre en las evacuaciones o que no tolere ni cucharaditas. En menores de seis meses, valoración antes de juntar señales.\n\n💙 Si ya le diste refresco sin gas, no te castigues: lo dimos todas, es lo que se usaba en casa de nuestras mamás. Esto no se trata de lo que hiciste anoche, se trata de qué haces en la siguiente hora. No estás sola en esto.\n\n💬 ¿Qué te enseñaron a dar en casa cuando se te enfermaba del estómago de chiquita? Cuéntamelo abajo, los leo todos.\n\n🔖 Guarda este post ahorita, no después. La gastroenteritis siempre llega de noche, en fin de semana o a media posada, y nadie se acuerda de las cucharaditas cada pocos minutos cuando lleva tres sábanas cambiadas. Tenerlo guardado es tener el paso a paso sin buscar en Google a las 3 de la mañana. Y mándaselo a la mamá que va a pasar Navidad con toda la familia, a la que tiene bebé chiquito y a la abuela que todavía jura por el té con galleta: a ella también le sirve leerlo.\n\n📲 ¿Tu hijo lleva más de un día sin tolerar líquidos, lo ves decaído o es menor de seis meses? Eso se valora. Agenda tu consulta en Durango por Doctoralia, el enlace está en la biografía, o escríbeme por WhatsApp si tienes dudas de cómo dar el suero.",
+  "pilar": "temporada invernal",
+  "objetivo": "guardar",
+  "nota": "6 láminas. Gastroenteritis de temporada. Suero oral en tomas pequeñas y frecuentes, cucharadita cada pocos minutos si vomita. No dejar de alimentar. Nada de refrescos ni bebidas deportivas como sustituto. Señales de deshidratación: boca seca, sin lágrimas, pañal seco por horas, muy decaído. Viene de los extras de reserva.",
+  "hashtags": [
+    "#SueroOral",
+    "#PosadasConNiños",
+    "#PediatriaParaMamas",
+    "#CrianzaSinCulpa",
+    "#PediatraDurango"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "*Vómito y diarrea* **después de la posada**",
+      "pregunta": "Diciembre siempre cobra factura",
+      "foto": "/proyectos/dra-mildreth-solis-bravo/media/vomito-y-diarrea-despues-de-las-posadas-el-suero-oral-bien-d/pexels-5728164.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Any Lane",
+        "url": "https://www.pexels.com/photo/black-family-celebrating-christmas-at-served-table-at-home-5728164/"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Comió de todo* **en la posada**",
+      "bajada": "No contaste cuánto comió. Nadie cuenta.",
+      "cuerpo": "Tamales, ponche, buñuelos, el refresco del tío y la bolsa de la piñata. A las dos de la mañana vomitó la cama y tú llevas tres cambios de sábanas. Pasa en todas las casas de diciembre. No hiciste nada mal: esto es gastroenteritis de temporada y casi siempre se maneja en casa.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "pinata"
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*La ciencia* **dice**",
+      "bajada": "El suero oral es el tratamiento, no el extra.",
+      "cuerpo": "En la mayoría de los niños con vómito y diarrea, la rehidratación oral es el manejo de primera línea: repone agua y sales en la proporción exacta que el intestino sí absorbe. El suero no corta la diarrea, nunca fue su trabajo. Su trabajo es evitar que tu hijo se deshidrate mientras el cuerpo se repone.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "oral rehydration salts sachet with glass"
+      },
+      "fuente": "AAP · OMS"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*\"Mejor un refresco* **sin gas\"**",
+      "bajada": "Todas lo hemos dado. Y no rehidrata.",
+      "cuerpo": "El refresco sin gas, el jugo y las bebidas de deportistas traen mucha azúcar y muy poca sal. Esa azúcar jala agua hacia el intestino y puede dejar las evacuaciones todavía más aguadas. No son veneno. Simplemente no están hechas para rehidratar a un niño enfermo. El suero oral sí.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "sports drink bottle and soda can"
+      },
+      "fuente": "Mayo Clinic · AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "*Dejar de comer* **alarga la diarrea**",
+      "bajada": "El té con galleta ya no se recomienda.",
+      "cuerpo": "Ayunar no descansa al intestino: lo deja sin material para repararse y estira los días de diarrea. El pecho o la fórmula siguen igual, a libre demanda, y se ofrecen más seguido. La comida normal se retoma en porciones chicas en cuanto acepte, aunque no se la acabe. Comer poquito es mejor que no comer.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "small bowl of soup with spoon"
+      },
+      "fuente": "AAP · KidsHealth"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo dar el **suero oral bien**",
+      "puntos": [
+        "→ **Poquito y seguido:** una cucharadita cada pocos minutos. Un vaso completo de golpe se regresa igual de rápido.",
+        "→ **Si vomita, no suspendas:** espera unos minutos y retoma con cucharaditas. Suspender es lo que lleva a la deshidratación.",
+        "→ **Suero oral de farmacia:** el casero improvisado puede quedar con demasiada sal o demasiada azúcar.",
+        "→ **Sigue alimentando:** pecho, fórmula y comida normal. El suero repone líquidos, no alimenta.",
+        "→ **Sin refrescos ni bebidas de deportistas:** acompañan, pero no sustituyen al suero oral."
+      ],
+      "fuente": "OMS · AAP"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuándo **venir a consulta**",
+      "bajada": "Guarda esta lámina: en diciembre se usa.",
+      "cuerpo": "Pide valoración si ves boca y lengua secas, llanto sin lágrimas, pañal seco varias horas o muy poca pipí, decaimiento que no mejora entre vómitos, sangre en las evacuaciones o si no tolera ni las cucharaditas. En menores de seis meses no esperes a juntar señales: que lo valoren antes.",
+      "visual": {
+        "clase": "icono",
+        "iconoSugerido": "clean folded diaper with small clock"
+      },
+      "fuente": "KidsHealth · AAP"
+    }
+  ]
+}
