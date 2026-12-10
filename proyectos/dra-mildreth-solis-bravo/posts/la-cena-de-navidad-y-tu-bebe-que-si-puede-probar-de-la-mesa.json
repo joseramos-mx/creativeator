@@ -39,6 +39,7 @@
       "cuerpo": "Son las once de la noche, el bebé lleva dos horas despierto de más y alguien ya le acercó la cuchara. \"Nada más tantito, para que pruebe\". Y tú no quisiste hacer la escena enfrente de toda la familia. Todos hemos cedido en algún momento. Esto no es para regañarte.",
       "visual": {
         "clase": "icono",
+        "slug": "small-spoon-with-a-bite-of-food",
         "iconoSugerido": "small spoon with a bite of food"
       }
     },
