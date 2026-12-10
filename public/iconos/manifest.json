@@ -2169,6 +2169,30 @@
   "fecha": "2026-11-09"
  },
  {
+  "slug": "small-christmas-dinner-plate-with-baby-portions",
+  "nombre": "small christmas dinner plate with baby portions",
+  "etiquetas": [
+   "small",
+   "christmas",
+   "dinner",
+   "plate",
+   "with",
+   "baby",
+   "portions",
+   "bebe",
+   "nino",
+   "recien-nacido"
+  ],
+  "color": "#E6D5CE",
+  "w": 1024,
+  "h": 1024,
+  "bytes": 605724,
+  "origen": "generado",
+  "proveedor": "gemini-3.1-flash-image",
+  "prompt": "small christmas dinner plate with baby portions",
+  "fecha": "2026-12-10"
+ },
+ {
   "slug": "small-kids-chair-with-plate-on-table",
   "nombre": "small kids chair with plate on table",
   "etiquetas": [
