@@ -1,0 +1,122 @@
+{
+  "slug": "este-ano-me-toco-ver-a-muchas-familias-cumplir-un-sueno",
+  "tema": "Mensaje de fin de año: las familias que este año cumplieron su sueño de viajar",
+  "creado": "2026-12-24",
+  "estado": "borrador",
+  "paleta": "turquesa",
+  "copy": "Este año vi a varias familias cumplir el sueño de Europa. ✈️\n\nUnas llevaban años diciendo \"algún día\". Otras se decidieron en una llamada de domingo.\nLo que aprendí viéndolas: el sueño no se cumple de un jalón, se arma con tiempo, con fechas y con alguien del otro lado del teléfono.\nY lo que más me agradecieron no fue el itinerario, fue saber que si algo se movía allá, no estaban solas.\n\nYo me fui a Francia a los 25 con una beca de la SEP y recorrí Europa de mochilera; por eso sé que el \"algún día\" sí puede tener fecha.\n\nSi estás leyendo esto y ya sabes con quién quieres ir, mándaselo. Que el próximo año empiece con esa plática. 🌍\n\n#ViajesQueInspiran #EuropaATuMedida #ViajarEnFamilia #NavidadViajera #AgenteDeViajesEuropaCDMX",
+  "pilar": "Fátima en persona",
+  "objetivo": "compartir",
+  "nota": "Formato A, fotos con frase. Mensaje navideño de Fátima con su foto y fotos de viajes del año (clientes solo con permiso). Sin venta. Fátima aprueba el texto en su voz.",
+  "hashtags": [
+    "#ViajesQueInspiran",
+    "#EuropaATuMedida",
+    "#ViajarEnFamilia",
+    "#NavidadViajera",
+    "#AgenteDeViajesEuropaCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Este año\nVi cumplirse muchos sueños",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/este-ano-me-toco-ver-a-muchas-familias-cumplir-un-sueno/pexels-19765680.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Dark Astraal",
+        "url": "https://www.pexels.com/photo/the-eiffel-tower-in-las-vegas-19765680/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 93.7
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Vi\nPrimeras veces en Europa",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/este-ano-me-toco-ver-a-muchas-familias-cumplir-un-sueno/pexels-29116478.jpg",
+        "ideaImagen": "Atardecer sobre el lago de El Retiro en Madrid con botes de remo navegando y el cielo despejado al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Catalina  Herrera",
+          "url": "https://www.pexels.com/photo/couple-enjoying-boat-ride-in-madrid-park-29116478/"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Saint-Malo, Francia",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/saint-malo/831772e0.jpg",
+        "ideaImagen": "Fátima con gorro rosa apoyada en una baranda frente al mar en Saint-Malo, luz natural de día nublado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Vi\nMaletas con años de espera",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/este-ano-me-toco-ver-a-muchas-familias-cumplir-un-sueno/pexels-38553713.jpg",
+        "ideaImagen": "Calle empedrada vacía de Florencia en una mañana tranquila, con el piso despejado al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Vlad Baranov",
+          "url": "https://www.pexels.com/photo/charming-alley-in-florence-tuscany-italy-38553713/"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Gracias\nPor dejarme ser parte",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/este-ano-me-toco-ver-a-muchas-familias-cumplir-un-sueno/pexels-35807060.jpg",
+        "ideaImagen": "Estanque entre árboles otoñales y hojas caídas en un parque de Brujas, sin personas",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Alisa Skripina",
+          "url": "https://www.pexels.com/photo/scenic-autumn-view-in-brugge-belgium-35807060/"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Feliz Navidad\nQue el próximo tenga vuelo",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/italia/florencia/5246124b.jpg",
+        "ideaImagen": "Vista panorámica de los techos de Florencia con una torre medieval y el Duomo al fondo, cielo abierto arriba",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
