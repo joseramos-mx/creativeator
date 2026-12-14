@@ -28,3 +28,13 @@ export function estiloEncuadre(ov: Overrides | undefined): CSSProperties {
   }
   return estilo;
 }
+
+/**
+ * El encuadre de una foto en recuadro (la de los slides de contenido): solo
+ * la posición. El zoom con `transform` agrandaría el recuadro entero, con sus
+ * esquinas redondas, y no solo la foto de adentro.
+ */
+export function posicionEncuadre(ov: Overrides | undefined): CSSProperties {
+  if (ov?.fotoX === undefined && ov?.fotoY === undefined) return {};
+  return { backgroundPosition: `${ov.fotoX ?? 50}% ${ov.fotoY ?? 50}%` };
+}

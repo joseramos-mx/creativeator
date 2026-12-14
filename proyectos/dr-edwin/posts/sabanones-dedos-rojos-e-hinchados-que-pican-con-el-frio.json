@@ -59,7 +59,11 @@
           "licencia": "Uso autorizado por la cuenta"
         }
       },
-      "fuente": "Mayo Clinic"
+      "fuente": "Mayo Clinic",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 85
+      }
     },
     {
       "tipo": "contenido",

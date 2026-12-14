@@ -217,6 +217,14 @@ export function PanelSlide({
             {slide.visual.clase === 'foto' ? (
               <>
                 <Imagen ruta={slide.visual.src} />
+                {slide.visual.src && slide.visual.src !== FOTO_PENDIENTE ? (
+                  <Encuadre
+                    foto={slide.visual.src}
+                    ov={slide.overrides}
+                    poner={(e) => setPost((p) => ponerEncuadre(p, indice, e))}
+                    enRecuadro
+                  />
+                ) : null}
                 {/* La idea de imagen es lo que habría cazado la foto del gimnasio:
                     dice qué debería mostrar el slide. Va como campo y no como
                     nota al pie porque hay que poder corregir lo que escribió la
@@ -460,10 +468,17 @@ function Encuadre({
   foto,
   ov,
   poner,
+  enRecuadro = false,
 }: {
   foto: string;
   ov: ValoresEncuadre | undefined;
   poner: (e: ValoresEncuadre | undefined) => void;
+  /**
+   * La foto de un slide de contenido: va en un recuadro de tamaño variable,
+   * así que no hay zoom (agrandaría el recuadro) ni automático (calcula para
+   * la vista de la portada). Solo se mueve.
+   */
+  enRecuadro?: boolean;
 }) {
   const api = useApi();
   const [calculando, setCalculando] = useState(false);
@@ -492,14 +507,15 @@ function Encuadre({
   useEffect(() => {
     if (anterior.current === foto) return;
     anterior.current = foto;
-    if (foto !== FOTO_PENDIENTE) void automatico();
+    if (foto !== FOTO_PENDIENTE && !enRecuadro) void automatico();
     // Solo cuando cambia la foto; `automatico` lee la foto nueva.
   }, [foto]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const x = ov?.fotoX ?? 50;
   const y = ov?.fotoY ?? 50;
   const zoom = ov?.fotoZoom ?? 1;
-  const mover = (cambio: ValoresEncuadre) => poner({ fotoX: x, fotoY: y, fotoZoom: zoom, ...cambio });
+  const mover = (cambio: ValoresEncuadre) =>
+    poner({ fotoX: x, fotoY: y, ...(enRecuadro ? {} : { fotoZoom: zoom }), ...cambio });
 
   return (
     <div className="encuadre">
@@ -512,21 +528,25 @@ function Encuadre({
         <span>↑ ↓</span>
         <input type="range" min={0} max={100} step={1} value={y} onChange={(e) => mover({ fotoY: Number(e.target.value) })} />
       </label>
-      <label className="encuadre__fila">
-        <span>zoom</span>
-        <input
-          type="range"
-          min={1}
-          max={2.5}
-          step={0.05}
-          value={zoom}
-          onChange={(e) => mover({ fotoZoom: Number(e.target.value) })}
-        />
-      </label>
+      {enRecuadro ? null : (
+        <label className="encuadre__fila">
+          <span>zoom</span>
+          <input
+            type="range"
+            min={1}
+            max={2.5}
+            step={0.05}
+            value={zoom}
+            onChange={(e) => mover({ fotoZoom: Number(e.target.value) })}
+          />
+        </label>
+      )}
       <div className="fila">
-        <button type="button" className="boton sm" onClick={() => void automatico()} disabled={calculando}>
-          {calculando ? 'buscando el foco…' : 'Automático'}
-        </button>
+        {enRecuadro ? null : (
+          <button type="button" className="boton sm" onClick={() => void automatico()} disabled={calculando}>
+            {calculando ? 'buscando el foco…' : 'Automático'}
+          </button>
+        )}
         <button type="button" className="boton sm" onClick={() => poner(undefined)} disabled={ov?.fotoX === undefined && ov?.fotoY === undefined && ov?.fotoZoom === undefined}>
           como venía
         </button>

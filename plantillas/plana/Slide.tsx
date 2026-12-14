@@ -4,7 +4,7 @@ import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode }
 import { AyudasDeAjuste } from '../clinica/partes/Ayudas';
 import type { PropsSlide } from '../clinica/Slide';
 import { numeroDeSlide, type Marca, type Overrides, type Slide as TSlide } from '../clinica/tipos';
-import { estiloEncuadre } from '../encuadre';
+import { estiloEncuadre, posicionEncuadre } from '../encuadre';
 import { disenoDe, paletaDelPost } from '../paletas';
 
 /**
@@ -246,6 +246,7 @@ export function Slide({ slides, indice, marca, ayudas, id, paleta, colores }: Pr
             className="plana__media"
             style={{
               backgroundImage: `url(${visual.src})`,
+              ...posicionEncuadre(ov),
               width: ov?.mediaAncho ?? undefined,
               height: visual.alto ?? ov?.mediaAlto ?? undefined,
             }}

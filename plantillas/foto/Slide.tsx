@@ -166,7 +166,7 @@ export function Slide({ slides, indice, marca, ayudas, id, paleta, colores }: Pr
       {foto ? (
         <div
           className="foto__imagen"
-          style={{ backgroundImage: `url(${foto})`, ...(slide.tipo === 'portada' ? estiloEncuadre(ov) : null) }}
+          style={{ backgroundImage: `url(${foto})`, ...estiloEncuadre(ov) }}
         />
       ) : null}
       <div className="foto__velo" />

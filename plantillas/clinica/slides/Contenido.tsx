@@ -13,6 +13,7 @@ import type { Marca, Overrides, SlideContenido } from '../tipos';
 import { usarAjuste } from '../usarAjuste';
 import { useReportarAjuste } from '../avisos';
 import { variablesDePlantilla } from '../variables';
+import { posicionEncuadre } from '../../encuadre';
 
 /**
  * El caballo de batalla: título, bajada opcional, cuerpo y un elemento visual
@@ -89,6 +90,7 @@ export function Contenido({
             className="media"
             style={{
               backgroundImage: `url(${slide.visual.src})`,
+              ...posicionEncuadre(ov),
               width: ov.mediaAncho ?? undefined,
               height: slide.visual.alto ?? ov.mediaAlto ?? undefined,
             }}
