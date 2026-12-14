@@ -1,0 +1,113 @@
+{
+  "slug": "regalar-un-viaje-asi-se-hace-sin-echar-a-perder-la-sorpresa",
+  "tema": "Cómo regalar un viaje sin echar a perder la sorpresa",
+  "creado": "2026-12-21",
+  "estado": "borrador",
+  "paleta": "ambar",
+  "copy": "Regalar un viaje suena imposible en diciembre. No lo es. ✈️\n\nTres cosas que me preguntan siempre en esta época:\n• Las fechas se eligen sin preguntar: calendario escolar, días de vacaciones y el puente más largo del año. Con eso cotizo.\n• No se paga todo de golpe: se aparta con un anticipo y el resto se liquida antes de la salida. Europa a la medida desde [PRECIO] por persona, sujeto a disponibilidad.\n• Lo que se entrega en Navidad es un sobre con la ciudad y el itinerario día por día, no un correo reenviado.\n\nYo viví en Francia y recorrí Europa como mochilera: sé dónde sí vale la pena pagar la entrada y dónde no, y eso es lo que acaba dentro del sobre.\n\nEscríbeme REGALO por WhatsApp (link en la bio) y agendamos una videollamada para armarlo antes de que se acabe el año 💬\n\n#RegalarUnViaje #EuropaATuMedida #ViajarEnFamilia #SíSePuede #EuropaDesdeCDMX",
+  "pilar": "Lo que cuesta de verdad",
+  "objetivo": "agendar",
+  "nota": "Formato B, carrusel de tips. Cómo regalar un viaje: elegir fechas sin preguntar, apartar con anticipo, cómo darlo en Navidad. Solo si Fátima confirma que ofrece viajes de regalo; si no, cambiar por \"Qué empacar para Europa en invierno\". CTA: escríbeme REGALO por WhatsApp.",
+  "hashtags": [
+    "#RegalarUnViaje",
+    "#EuropaATuMedida",
+    "#ViajarEnFamilia",
+    "#SíSePuede",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Regalar un viaje\nsin arruinarlo",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/fotos/belgica/brujas/99ea650c.jpg",
+      "fotoCredito": {
+        "fuente": "Proporcionada por la cuenta",
+        "licencia": "Uso autorizado por la cuenta"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Las fechas, sin preguntar",
+      "cuerpo": "No le preguntes cuándo puede viajar: revisa el calendario escolar, sus días de vacaciones y el puente más largo del año. Con eso me alcanza para cotizar.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/cd244589.jpg",
+        "ideaImagen": "Canal de Brujas con árboles de otoño y una iglesia a lo lejos, sin gente en primer plano.",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Aparta hoy, paga después",
+      "cuerpo": "No tienes que cubrir el viaje completo en diciembre. Se aparta con un anticipo y el resto se liquida en pagos antes de la fecha de salida.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/0e039181.jpg",
+        "ideaImagen": "Castillo junto a un canal rodeado de árboles otoñales en Brujas, con el cielo despejado al centro.",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Brujas, un martes cualquiera",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/acaa60cd.jpg",
+        "ideaImagen": "Mujer de espaldas junto a un lago rodeado de árboles otoñales y hojas caídas en un parque de Brujas.",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Dalo en papel",
+      "cuerpo": "Un sobre con el nombre de la ciudad y el itinerario día por día se siente mucho más que un voucher reenviado por correo a las once de la noche.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/bf7b5fed.jpg",
+        "ideaImagen": "Canal de Brujas bordeado de edificios históricos con un puente y barandal de hierro en primer plano.",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El regalo empieza\nel día que lo abren",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/regalar-un-viaje-asi-se-hace-sin-echar-a-perder-la-sorpresa/pexels-34392311.jpg",
+        "ideaImagen": "Estanque entre árboles otoñales y hojas caídas en un parque de Brujas, sin personas.",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Natalia Sevruk",
+          "url": "https://www.pexels.com/photo/autumn-leaves-in-urban-park-setting-34392311/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
