@@ -1,0 +1,113 @@
+{
+  "slug": "semana-santa-2027-se-reserva-ahora-no-en-febrero",
+  "tema": "Semana Santa 2027 se reserva ahora, no en febrero",
+  "creado": "2026-12-16",
+  "estado": "borrador",
+  "paleta": "niebla",
+  "copy": "Semana Santa 2027 no se arma en febrero de 2027.\n\nSon del 21 al 28 de marzo y esa semana vuela medio México: los asientos en tarifa baja son los primeros en irse y lo que queda se encarece conforme se acerca la fecha.\nEn Europa, las habitaciones para familias de cuatro son pocas de por sí; cuando aparecen tarde, terminas pagando dos cuartos o durmiendo lejos del centro.\nEn Orlando se juntan nuestra Semana Santa y el spring break gringo: reservar con tiempo es lo que te deja elegir hotel, orden de parques y estrategia de filas.\nItinerarios familiares a Europa desde [PRECIO] por persona y Orlando desde [PRECIO], sujeto a disponibilidad. Para documentos y requisitos de entrada, revisa siempre el sitio de la SRE.\n\nYo viví en Francia y recorrí Europa con presupuesto de mochilera: sé dónde sí vale la pena pagar la entrada y dónde no.\n\nAgenda tu cita por WhatsApp y armamos juntos tu Semana Santa 2027 ✈️\n\n#SemanaSanta2027 #ViajeEnFamilia #EuropaAMedida #ViajarConTiempo #EuropaDesdeCDMX",
+  "pilar": "Celebraciones y familias",
+  "objetivo": "agendar",
+  "nota": "Formato B, carrusel de tips. Semana Santa 2027 es del 21 al 28 de marzo: por qué reservar ya (vuelos, hoteles familiares, parques llenos). Orlando y Europa. Precios \"desde\" en el copy como [PRECIO] hasta que Fátima confirme. CTA: cotiza por WhatsApp.",
+  "hashtags": [
+    "#SemanaSanta2027",
+    "#ViajeEnFamilia",
+    "#EuropaAMedida",
+    "#ViajarConTiempo",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Semana Santa 2027\nse reserva hoy",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/f70cfa7b.jpg",
+      "fotoCredito": {
+        "fuente": "Proporcionada por la cuenta",
+        "licencia": "Uso autorizado por la cuenta"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Primero el vuelo",
+      "cuerpo": "Del 21 al 28 de marzo vuela medio México al mismo tiempo. Las tarifas bajas se acaban primero y lo que queda sube semana con semana.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/bruselas/dbf9fdbc.jpg",
+        "ideaImagen": "Avión estacionado en la pista de un aeropuerto europeo de noche, escena real de viaje",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuartos para cuatro",
+      "cuerpo": "En Europa casi no hay habitaciones para cuatro personas. Las pocas que existen se van primero y después toca pagar dos cuartos o cambiar de zona.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/italia/florencia/153b5334.jpg",
+        "ideaImagen": "Calle empedrada y tranquila de Florencia a primera hora, sin gente, con el piso despejado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Orlando en marzo",
+      "cuerpo": "Los parques reciben a la vez la Semana Santa mexicana y las vacaciones de primavera de Estados Unidos. Reservar antes decide hotel, días y estrategia de filas.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/semana-santa-2027-se-reserva-ahora-no-en-febrero/pexels-36433311.jpg",
+        "ideaImagen": "Familia caminando hacia la entrada de un parque de diversiones en un día soleado, sin marcas ni personajes visibles",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Paul De Vota",
+          "url": "https://www.pexels.com/photo/lively-carnival-scene-at-fantasy-theme-park-36433311/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Trevi en temporada alta",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/italia/roma/94b8b77b.jpg",
+        "ideaImagen": "Multitud de turistas apretada frente a la Fontana di Trevi en un día nublado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Marzo 2027\nse decide hoy",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/espana/madrid/a1c176c3.jpg",
+        "ideaImagen": "Atardecer sobre el lago de El Retiro con botes de remo navegando, cielo amplio y despejado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
