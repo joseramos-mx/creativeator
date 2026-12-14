@@ -35,6 +35,18 @@
     },
     {
       "tipo": "contenido",
+      "titulo": "*¿Qué es* **un sabañón?**",
+      "bajada": "No es alergia ni congelación: es frío húmedo.",
+      "cuerpo": "Los sabañones (perniosis) son la reacción exagerada de los vasos pequeños de la piel al frío húmedo. La piel se enfría, se vuelve a calentar mal y se inflama. Salen en dedos de manos y pies, y a veces en orejas o nariz. Aparecen horas después de la exposición.",
+      "visual": {
+        "clase": "icono",
+        "slug": "wool-mitten",
+        "iconoSugerido": "wool mitten"
+      },
+      "fuente": "Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
       "titulo": "*El error más común:*\n**calentar de golpe**",
       "bajada": "El cambio brusco inflama más y hace que pique más.",
       "cuerpo": "Aquí no hace falta nieve: el aire seco y las mañanas frías de la temporada bastan. Y lo que más empeora el cuadro es calentar rápido los dedos: agua caliente, calentón, manos pegadas al radiador. Mejor entrar en calor despacio, con ropa seca y temperatura ambiente.",
@@ -51,18 +63,6 @@
         }
       },
       "fuente": "AAD"
-    },
-    {
-      "tipo": "contenido",
-      "titulo": "*¿Qué es* **un sabañón?**",
-      "bajada": "No es alergia ni congelación: es frío húmedo.",
-      "cuerpo": "Los sabañones (perniosis) son la reacción exagerada de los vasos pequeños de la piel al frío húmedo. La piel se enfría, se vuelve a calentar mal y se inflama. Salen en dedos de manos y pies, y a veces en orejas o nariz. Aparecen horas después de la exposición.",
-      "visual": {
-        "clase": "icono",
-        "slug": "wool-mitten",
-        "iconoSugerido": "wool mitten"
-      },
-      "fuente": "Mayo Clinic"
     },
     {
       "tipo": "contenido",
