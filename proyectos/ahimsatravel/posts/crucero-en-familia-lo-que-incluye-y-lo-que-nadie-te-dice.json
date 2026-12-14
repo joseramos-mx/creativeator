@@ -1,0 +1,128 @@
+{
+  "slug": "crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice",
+  "tema": "Crucero en familia: lo que incluye y lo que nadie te dice",
+  "creado": "2026-12-30",
+  "estado": "borrador",
+  "paleta": "ambar",
+  "copy": "El crucero no sale caro: sale caro lo que no preguntaste.\n\nEn la tarifa casi siempre vienen cabina, comidas de los restaurantes principales, shows, albercas y club de niños. Lo que se paga aparte: propinas que la naviera carga por persona y por noche, bebidas, wifi, restaurantes de especialidad y las excursiones en puerto.\nLas cabinas que duermen a cuatro son las primeras en agotarse, así que esas se apartan con meses de anticipación.\nY en varios puertos puedes bajar por tu cuenta y caminar el centro sin pagar excursión: ahí es donde te armo la ruta.\nSalidas desde [PRECIO] por persona, sujeto a disponibilidad.\n\nMis clientes me han escrito de madrugada desde el otro lado del mundo y contesto: eso no viene en ningún folleto.\n\nEscríbeme por WhatsApp y agendamos una videollamada para cotizar tu crucero en familia 🧳💬\n\n#CruceroEnFamilia #ViajarEnFamilia #VacacionesEnFamilia #AhimsaTravel #CruceroEnFamiliaCDMX",
+  "pilar": "Celebraciones y familias",
+  "objetivo": "agendar",
+  "nota": "Formato B, carrusel de tips. Qué incluye la tarifa, propinas, excursiones, bebidas, cabina para 4. Precios \"desde\" como [PRECIO] hasta que Fátima confirme. CTA: cotiza tu crucero por WhatsApp.",
+  "hashtags": [
+    "#CruceroEnFamilia",
+    "#ViajarEnFamilia",
+    "#VacacionesEnFamilia",
+    "#AhimsaTravel",
+    "#CruceroEnFamiliaCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Crucero en familia\nla letra chiquita",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-35192391.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "𝔸𝔹ℍ𝔸𝕐       𝕊𝕀ℝ𝕆ℍ𝕀",
+        "url": "https://www.pexels.com/photo/cruise-ship-at-sea-with-clear-blue-sky-35192391/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 51.3
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que sí entra en la tarifa",
+      "cuerpo": "Cabina, comidas en los restaurantes principales, shows, albercas y club de niños. Con eso solo, una familia ya come y se entretiene todo el día.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-24643922.jpg",
+        "ideaImagen": "Comedor principal de un crucero con mesas servidas y familias cenando al fondo",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Elizabeth Ferreira",
+          "url": "https://www.pexels.com/photo/a-set-table-by-the-round-window-in-a-restaurant-on-a-cruise-ship-24643922/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Las propinas no son opcionales",
+      "cuerpo": "Casi todas las navieras las cargan a tu cuenta por persona y por noche. Súmalas desde el principio, junto con bebidas, wifi y restaurantes de especialidad.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-12260932.jpg",
+        "ideaImagen": "Alberca de cubierta de un crucero con camastros y gente alrededor en un día soleado",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Ahmed ؜",
+          "url": "https://www.pexels.com/photo/close-up-of-the-exterior-of-a-large-cruise-ship-12260932/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cabina para cuatro",
+      "cuerpo": "Las que duermen a cuatro con literas son pocas y se acaban primero. Si viajan niños, se reserva con meses de anticipación, no en la última semana.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-39007730.jpg",
+        "ideaImagen": "Camarote de crucero con cama tendida y ventana o balcón al mar, luz natural",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Marika Bafaro",
+          "url": "https://www.pexels.com/photo/serene-morning-view-from-a-cozy-cabin-window-39007730/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El puerto, por tu cuenta",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-27419760.jpg",
+        "ideaImagen": "Callejón empedrado y vacío del casco antiguo de una ciudad portuaria europea",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "AXP Photography",
+          "url": "https://www.pexels.com/photo/a-cobblestone-street-with-a-sign-on-it-27419760/"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo caro no es el crucero\nes lo que no preguntaste",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-12473551.jpg",
+        "ideaImagen": "Barandal de la cubierta de un crucero al atardecer con el mar abierto detrás",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "esrageziyor",
+          "url": "https://www.pexels.com/photo/a-person-standing-on-the-deck-of-ship-cruising-on-the-ocean-12473551/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
