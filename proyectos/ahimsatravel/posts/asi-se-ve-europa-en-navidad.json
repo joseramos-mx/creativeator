@@ -1,0 +1,116 @@
+{
+  "slug": "asi-se-ve-europa-en-navidad",
+  "tema": "Así se ve Europa en Navidad",
+  "creado": "2026-12-18",
+  "estado": "borrador",
+  "paleta": "turquesa",
+  "copy": "En diciembre, Europa oscurece a las cinco de la tarde.\n\nY eso cambia todo tu itinerario: museos y calles por la mañana, mercados navideños al caer la noche, que es cuando se ven como en las fotos.\nLo que nadie te dice: muchos mercados abren desde finales de noviembre y varios desarman el 23 o 24, así que viajar entre Navidad y Año Nuevo no siempre es verlos.\nLas fechas del 20 al 31 son las más peleadas en vuelos y trenes: entre más tarde reservas, más caro sale todo. Un viaje así arranca desde [PRECIO] por persona, sujeto a disponibilidad.\nY el frío se planea igual que el itinerario: capas, calzado impermeable y nada de maleta de más.\n\nViví en Francia y recorrí Europa como mochilera: el invierno de allá no se improvisa, se arma con tiempo.\n\nMándaselo a esa persona con la que dices cada año \"vamos en diciembre\" y guárdalo para tu próximo diciembre 🧳\n\n#NavidadEnEuropa #MercadosNavideños #ViajarEnDiciembre #EuropaConCriterio #AgenteDeViajesEuropaCDMX",
+  "pilar": "Europa con criterio",
+  "objetivo": "compartir",
+  "nota": "Formato A, fotos con frase. Fotos propias de mercados navideños de Alemania, Francia y Bélgica, una frase corta por foto. CTA: guarda para tu próximo diciembre.",
+  "hashtags": [
+    "#NavidadEnEuropa",
+    "#MercadosNavideños",
+    "#ViajarEnDiciembre",
+    "#EuropaConCriterio",
+    "#AgenteDeViajesEuropaCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Diciembre\nhuele a vino caliente",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/asi-se-ve-europa-en-navidad/pexels-35452472.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Râmbeț Ioana",
+        "url": "https://www.pexels.com/photo/festive-christmas-market-stalls-at-dusk-35452472/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 25.1
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "A las cinco\nya es de noche",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/3f657d7a.jpg",
+        "ideaImagen": "Ciudad europea de noche en invierno, con un monumento iluminado al fondo y el cielo despejado en el centro del encuadre",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Brujas, con gorro",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/83859a0d.jpg",
+        "ideaImagen": "Momento real de viaje: abrigo, gorro y bufanda junto a un canal belga con los árboles ya sin hojas",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Luces, castañas\ny filas largas",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/asi-se-ve-europa-en-navidad/pexels-29888494.jpg",
+        "ideaImagen": "Gente haciendo fila frente a un puesto de comida caliente en un mercado navideño, de noche, con vapor y luces de fondo",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "İdil Ceren Çelikler",
+          "url": "https://www.pexels.com/photo/cozy-night-at-festive-street-food-stall-29888494/"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "París, gorro obligatorio",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/8e54cc93.jpg",
+        "ideaImagen": "Plano cerrado de alguien con gorro de lana y abrigo en una calle de París en días fríos, sin monumentos detrás",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El frío\nsí vale la pena",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/fb083899.jpg",
+        "ideaImagen": "Parque europeo en pleno invierno, árboles sin hojas y agua quieta, sin gente, con el centro despejado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
