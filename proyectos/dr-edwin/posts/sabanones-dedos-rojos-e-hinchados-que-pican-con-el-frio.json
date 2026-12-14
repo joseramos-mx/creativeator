@@ -54,6 +54,18 @@
     },
     {
       "tipo": "contenido",
+      "titulo": "*¿Qué es* **un sabañón?**",
+      "bajada": "No es alergia ni congelación: es frío húmedo.",
+      "cuerpo": "Los sabañones (perniosis) son la reacción exagerada de los vasos pequeños de la piel al frío húmedo. La piel se enfría, se vuelve a calentar mal y se inflama. Salen en dedos de manos y pies, y a veces en orejas o nariz. Aparecen horas después de la exposición.",
+      "visual": {
+        "clase": "icono",
+        "slug": "wool-mitten",
+        "iconoSugerido": "wool mitten"
+      },
+      "fuente": "Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
       "titulo": "**Cómo se ve**\n*y qué se siente*",
       "bajada": "Pican más al pasar del frío al calor.",
       "cuerpo": "Manchas rojas o moradas e hinchadas, en varios dedos a la vez. Pican y arden, sobre todo al entrar a un lugar caliente. A veces duelen o se sienten dormidos. En los casos más marcados la piel se ampolla. Suelen durar de una a tres semanas.",
@@ -65,18 +77,6 @@
           "fuente": "Proporcionada por la cuenta",
           "licencia": "Uso autorizado por la cuenta"
         }
-      },
-      "fuente": "Mayo Clinic"
-    },
-    {
-      "tipo": "contenido",
-      "titulo": "*¿Qué es* **un sabañón?**",
-      "bajada": "No es alergia ni congelación: es frío húmedo.",
-      "cuerpo": "Los sabañones (perniosis) son la reacción exagerada de los vasos pequeños de la piel al frío húmedo. La piel se enfría, se vuelve a calentar mal y se inflama. Salen en dedos de manos y pies, y a veces en orejas o nariz. Aparecen horas después de la exposición.",
-      "visual": {
-        "clase": "icono",
-        "slug": "wool-mitten",
-        "iconoSugerido": "wool mitten"
       },
       "fuente": "Mayo Clinic"
     },
