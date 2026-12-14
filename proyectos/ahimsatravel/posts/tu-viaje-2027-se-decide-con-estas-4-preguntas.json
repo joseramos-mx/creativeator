@@ -1,0 +1,122 @@
+{
+  "slug": "tu-viaje-2027-se-decide-con-estas-4-preguntas",
+  "tema": "Las 4 preguntas que definen tu viaje 2027",
+  "creado": "2026-12-28",
+  "estado": "borrador",
+  "paleta": "ambar",
+  "copy": "Tu viaje 2027 no empieza con vuelos, empieza con 4 preguntas.\n\n1. ¿Cuándo? La temporada define clima, filas y precio. En Europa, julio y octubre son dos viajes distintos.\n2. ¿Con quién? Con niños se camina menos y se descansa más; en pareja cambia todo el ritmo del día.\n3. ¿Cuánto quieres invertir? Los viajes se arman desde [PRECIO] por persona, sujeto a disponibilidad, y se acomodan a tu número, no al revés.\n4. ¿Qué quieres sentir? Hay quien quiere museos y quien quiere un café de tres horas viendo pasar gente. Las dos respuestas son válidas.\n\nViví en Francia con una beca de la SEP y recorrí Europa como mochilera: por eso sé dónde sí vale la pena pagar la entrada y dónde no.\n\nComenta 2027 y te mando mi checklist para empezar a planear ✈️\n\n#Europa2027 #ViajarEnFamilia #PlaneaTuViaje #EuropaATuMedida #EuropaDesdeCDMX",
+  "pilar": "Europa con criterio",
+  "objetivo": "comentar",
+  "nota": "Formato B, carrusel de tips. Cuándo, quién va, cuánto quieren invertir y qué quieren sentir. CTA: comenta 2027 y te mando el checklist.",
+  "hashtags": [
+    "#Europa2027",
+    "#ViajarEnFamilia",
+    "#PlaneaTuViaje",
+    "#EuropaATuMedida",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Tu 2027 se decide\ncon 4 preguntas",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/tu-viaje-2027-se-decide-con-estas-4-preguntas/pexels-20347994.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Soph O.",
+        "url": "https://www.pexels.com/photo/empty-trees-by-the-pavement-in-paris-20347994/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "¿Cuándo?",
+      "cuerpo": "No es lo mismo Europa en julio que en octubre: cambia el clima, las filas y el precio. Decide la temporada antes que la ciudad.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/tu-viaje-2027-se-decide-con-estas-4-preguntas/pexels-3241866.jpg",
+        "ideaImagen": "Callejón empedrado y vacío del casco antiguo de Saint Malo, sin gente",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Adrien Olichon",
+          "url": "https://www.pexels.com/photo/houses-made-of-sones-along-a-narrow-cobblestone-street-3241866/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "¿Con quién?",
+      "cuerpo": "Viajar con niños, con tus papás o en pareja no se arma igual. El ritmo del día lo marca quien va, no el itinerario.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/0ab6b1ed.jpg",
+        "ideaImagen": "Una persona sola cruzando el amplio patio empedrado de un palacio francés en día nublado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "¿Cuánto quieres invertir?",
+      "cuerpo": "No es cuánto cuesta Europa, es cuánto quieres poner tú. Con un número real sobre la mesa se arma el viaje sin sorpresas.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/ec8a82d2.jpg",
+        "ideaImagen": "Vista a través de una puerta de vidrio hacia la pirámide del Louvre en París",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "París, al atardecer",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/tu-viaje-2027-se-decide-con-estas-4-preguntas/pexels-21358466.jpg",
+        "ideaImagen": "Mujer con abrigo y gorro frente a la Torre Eiffel al atardecer, momento real de viaje",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "amine photographe",
+          "url": "https://www.pexels.com/photo/woman-in-trench-standing-near-eiffel-tower-21358466/"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Responde las cuatro\ny ya empezaste",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/tu-viaje-2027-se-decide-con-estas-4-preguntas/pexels-38188131.jpg",
+        "ideaImagen": "La Torre Eiffel iluminada de noche sobre el horizonte de París",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Shlok Rana",
+          "url": "https://www.pexels.com/photo/aerial-view-of-paris-at-twilight-from-eiffel-tower-38188131/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
