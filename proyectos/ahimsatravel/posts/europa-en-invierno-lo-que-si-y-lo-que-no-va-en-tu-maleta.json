@@ -1,0 +1,119 @@
+{
+  "slug": "europa-en-invierno-lo-que-si-y-lo-que-no-va-en-tu-maleta",
+  "tema": "Europa en invierno: lo que sí y lo que no va en tu maleta",
+  "creado": "2026-12-23",
+  "estado": "borrador",
+  "paleta": "niebla",
+  "copy": "Europa en invierno no se empaca como Europa en verano.\n\nLo que sí: tres capas (térmica, suéter, abrigo que corte viento y agua), un par de zapatos impermeables ya usados, calcetines de lana, gorro, guantes y bufanda, y un adaptador tipo C con salidas USB.\nLo que no: cinco pares de zapatos, el abrigo que no cierra bien, la secadora de pelo (los hoteles la tienen) y el paraguas grande, que con viento no sirve de nada.\nY ojo: en trenes, museos y restaurantes hace calor. Si no te lo puedes quitar, estorba.\n\nViví un invierno en Francia con beca de la SEP y ahí entendí que el abrigo bonito pierde contra el abrigo que te deja caminar ocho horas.\n\nGuárdalo y mándaselo a quien va a empacar contigo, que esa plática se da mejor antes de la maleta. Si quieres el checklist completo, comenta EUROPA y te lo mando 🧳\n\n✈️",
+  "pilar": "Europa sin errores",
+  "objetivo": "compartir",
+  "nota": "Formato B, carrusel de tips. Capas, calzado para caminar con frío y lluvia, adaptador, lo que sobra. Si el carrusel \"5 errores en tu primer viaje a Europa\" no salió en noviembre, va este día en su lugar. CTA: guarda y comparte con quien viaja.",
+  "hashtags": [
+    "#EuropaEnInvierno",
+    "#MaletaDeViaje",
+    "#ViajarEnFamilia",
+    "#TipsDeViaje",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Europa en invierno\nLa mitad sobra",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/c598b5cf.jpg",
+      "fotoCredito": {
+        "fuente": "Proporcionada por la cuenta",
+        "licencia": "Uso autorizado por la cuenta"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Tres capas, no un abrigo enorme",
+      "cuerpo": "Térmica delgada, suéter y abrigo que corte viento y agua. Dentro de museos, trenes y restaurantes hace calor: lo que puedes quitarte vale más que lo que abulta.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/europa-en-invierno-lo-que-si-y-lo-que-no-va-en-tu-maleta/pexels-9388799.jpg",
+        "ideaImagen": "Mujer de espaldas abrigada junto a un lago con árboles y hojas caídas, en un parque europeo frío",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Анастасия Триббиани",
+          "url": "https://www.pexels.com/photo/woman-in-brown-coat-standing-on-snow-covered-ground-9388799/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Un par de zapatos, impermeable y ya usado",
+      "cuerpo": "Vas a caminar sobre empedrado mojado todo el día. Botas que ya rompiste, suela que no resbale y calcetines de lana. Los zapatos nuevos se pagan con ampollas.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/belgica/bruselas/cf323254.jpg",
+        "ideaImagen": "Plaza empedrada mojada después de la lluvia con gente caminando con paraguas",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Adaptador tipo C y batería portátil",
+      "cuerpo": "En Europa continental la clavija es redonda y en Reino Unido es otra. Lleva un adaptador con varias salidas USB: con frío el celular se descarga mucho más rápido.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/europa-en-invierno-lo-que-si-y-lo-que-no-va-en-tu-maleta/pexels-14468975.jpg",
+        "ideaImagen": "Adaptador de corriente europeo conectado a la pared de un cuarto de hotel, junto al cable del celular",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Fortal Fototeca",
+          "url": "https://www.pexels.com/photo/close-up-photo-of-white-adaptor-14468975/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "La mitad no se usa",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/europa-en-invierno-lo-que-si-y-lo-que-no-va-en-tu-maleta/pexels-9185803.jpg",
+        "ideaImagen": "Maleta abierta sobre una cama con ropa de invierno doblada a medio acomodar",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Timur Weber",
+          "url": "https://www.pexels.com/photo/woman-in-white-sweater-holding-a-beanie-9185803/"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Menos maleta\nMás Europa caminada",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/saint-malo/f50c193a.jpg",
+        "ideaImagen": "Callejón empedrado y vacío entre edificios de piedra en una ciudad europea con luz fría",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
