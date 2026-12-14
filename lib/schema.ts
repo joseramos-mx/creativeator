@@ -133,6 +133,7 @@ export const Emblema = z.object({
  */
 export const ESTILOS_FOTO = ['frase', 'texto', 'imagen'] as const;
 const EstiloFoto = z.enum(ESTILOS_FOTO);
+export type EstiloFoto = (typeof ESTILOS_FOTO)[number];
 
 const Portada = z.object({
   tipo: z.literal('portada'),
