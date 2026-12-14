@@ -1,0 +1,122 @@
+{
+  "slug": "4-07-am-una-clienta-me-escribe-desde-europa",
+  "tema": "4:07 am: una clienta escribe desde Europa y alguien contesta",
+  "creado": "2026-12-26",
+  "estado": "borrador",
+  "paleta": "turquesa",
+  "copy": "4:07 de la mañana. Una clienta me escribe desde Europa.\n\nLa diferencia horaria es de ocho o nueve horas: lo que allá pasa a media mañana, aquí cae de madrugada.\nPor eso cuando algo se mueve en un viaje, el problema casi nunca es el problema: es no tener a quién escribirle.\nMis clientes tienen mi WhatsApp antes, durante y después del viaje, y el itinerario completo lo armé yo, así que sé exactamente dónde están parados.\nLo que ella hizo esa madrugada fue escribir un mensaje. Lo demás lo resolví yo.\n\nYo contesto a la hora que sea. Viví en Francia, me recorrí Europa de mochilera y sé lo que se siente estar lejos sin saber a quién llamar.\n\nEscríbeme por WhatsApp y agendamos una videollamada para armar tu viaje juntos ✈️\n\n#ViajarConRespaldo #EuropaATuMedida #ViajesEnFamilia #PlaneaTuViaje #EuropaDesdeCDMX",
+  "pilar": "A las 4 de la mañana",
+  "objetivo": "agendar",
+  "nota": "Formato B, storytime en láminas, fondo oscuro. Qué pasó, qué hizo Fátima, lo que la clienta no tuvo que hacer. Requiere permiso de la clienta y captura con datos difuminados; no inventar detalles. CTA: viaja sabiendo que alguien te contesta, WhatsApp.",
+  "hashtags": [
+    "#ViajarConRespaldo",
+    "#EuropaATuMedida",
+    "#ViajesEnFamilia",
+    "#PlaneaTuViaje",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "4:07 am\nY contesté",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-19467128.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Niko Prodan",
+        "url": "https://www.pexels.com/photo/city-street-at-night-19467128/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 100
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Allá ya es mediodía",
+      "cuerpo": "Europa va ocho o nueve horas adelante. Cuando algo se mueve en tu viaje, en México es de madrugada. Y ahí es donde casi nadie contesta.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-41580331.jpg",
+        "ideaImagen": "Avión estacionado en la pista de un aeropuerto europeo durante la noche",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Melih Efe  korkmaz",
+          "url": "https://www.pexels.com/photo/airplane-preparation-on-rainy-night-tarmac-41580331/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que hice",
+      "cuerpo": "Me levanté, abrí el itinerario que yo misma armé, hablé con quien tenía que hablar y le regresé instrucciones claras. En su idioma y en una sola línea.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/italia/florencia/686dd12f.jpg",
+        "ideaImagen": "Fachada iluminada de una catedral europea de noche, calle vacía",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Una calle que no conoces",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-16588222.jpg",
+        "ideaImagen": "Callejón empedrado vacío entre edificios de piedra en un casco antiguo europeo",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Anastasiia Bushueva",
+          "url": "https://www.pexels.com/photo/empty-paved-street-in-an-old-town-part-of-a-city-16588222/"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Lo que ella no tuvo que hacer",
+      "cuerpo": "Traducir sola, discutir con un call center, pagar de más por resolver rápido ni perder un día de su viaje averiguando a quién llamar.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/italia/roma/9a94534f.jpg",
+        "ideaImagen": "Fuente iluminada de noche en Roma con poca gente alrededor",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Viaja sabiendo\nque alguien contesta",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-36752616.jpg",
+        "ideaImagen": "Bancas de parque al atardecer con la Torre Eiffel al fondo, sin gente al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Clement Lepetit",
+          "url": "https://www.pexels.com/photo/eiffel-tower-reflection-in-winter-mood-36752616/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
