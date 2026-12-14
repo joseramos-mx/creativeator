@@ -35,6 +35,25 @@
     },
     {
       "tipo": "contenido",
+      "titulo": "*El error más común:*\n**calentar de golpe**",
+      "bajada": "El cambio brusco inflama más y hace que pique más.",
+      "cuerpo": "Aquí no hace falta nieve: el aire seco y las mañanas frías de la temporada bastan. Y lo que más empeora el cuadro es calentar rápido los dedos: agua caliente, calentón, manos pegadas al radiador. Mejor entrar en calor despacio, con ropa seca y temperatura ambiente.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/dr-edwin/media/sabanones-dedos-rojos-e-hinchados-que-pican-con-el-frio/pexels-12932635.jpg",
+        "ideaImagen": "Un niño en casa acercando las manos a un calefactor o radiador en una mañana fría de invierno.",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Atlantic Ambience",
+          "url": "https://www.pexels.com/photo/a-boy-getting-warm-ear-a-fireplace-12932635/"
+        }
+      },
+      "fuente": "AAD"
+    },
+    {
+      "tipo": "contenido",
       "titulo": "**Cómo se ve**\n*y qué se siente*",
       "bajada": "Pican más al pasar del frío al calor.",
       "cuerpo": "Manchas rojas o moradas e hinchadas, en varios dedos a la vez. Pican y arden, sobre todo al entrar a un lugar caliente. A veces duelen o se sienten dormidos. En los casos más marcados la piel se ampolla. Suelen durar de una a tres semanas.",
@@ -60,25 +79,6 @@
         "iconoSugerido": "wool mitten"
       },
       "fuente": "Mayo Clinic"
-    },
-    {
-      "tipo": "contenido",
-      "titulo": "*El error más común:*\n**calentar de golpe**",
-      "bajada": "El cambio brusco inflama más y hace que pique más.",
-      "cuerpo": "Aquí no hace falta nieve: el aire seco y las mañanas frías de la temporada bastan. Y lo que más empeora el cuadro es calentar rápido los dedos: agua caliente, calentón, manos pegadas al radiador. Mejor entrar en calor despacio, con ropa seca y temperatura ambiente.",
-      "visual": {
-        "clase": "foto",
-        "src": "/proyectos/dr-edwin/media/sabanones-dedos-rojos-e-hinchados-que-pican-con-el-frio/pexels-12932635.jpg",
-        "ideaImagen": "Un niño en casa acercando las manos a un calefactor o radiador en una mañana fría de invierno.",
-        "credito": {
-          "fuente": "Pexels",
-          "licencia": "Pexels License",
-          "licenciaUrl": "https://www.pexels.com/license/",
-          "autor": "Atlantic Ambience",
-          "url": "https://www.pexels.com/photo/a-boy-getting-warm-ear-a-fireplace-12932635/"
-        }
-      },
-      "fuente": "AAD"
     },
     {
       "tipo": "lista",
