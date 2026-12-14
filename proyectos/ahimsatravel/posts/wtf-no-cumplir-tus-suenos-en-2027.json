@@ -1,0 +1,137 @@
+{
+  "slug": "wtf-no-cumplir-tus-suenos-en-2027",
+  "tema": "WTF no cumplir tus sueños en 2027",
+  "creado": "2026-12-31",
+  "estado": "borrador",
+  "paleta": "turquesa",
+  "copy": "Llevas años diciendo \"algún día\" y el año se vuelve a acabar.\n\nLo que nadie te dice: el viaje no se arma cuando sobra el dinero, se arma cuando le pones fecha. Un itinerario a Europa se puede planear con meses de anticipación y pagar poco a poco, y la temporada en que reservas cambia más el presupuesto que el destino que elijas.\nVuelos y hoteles se cotizan siempre \"desde\" y sujetos a disponibilidad, así que entre más lejos lo veas, más opciones tienes.\nY los documentos no se dejan para el final: revisa el sitio de la SRE antes que cualquier otra cosa.\n\nYo me fui a Francia con una beca y recorrí Europa como mochilera; aprendí que casi nadie viaja porque \"ya estaba listo\", viajan porque decidieron.\n\nMándale este post a esa persona con la que llevas años diciendo \"vamos\". Escríbeme por WhatsApp y lo armamos juntos ✈️",
+  "pilar": "Fátima en persona",
+  "objetivo": "compartir",
+  "nota": "Formato A, fotos con frase. Foto de viaje a sangre, frase en dos niveles. Cierre del año, tono cálido. CTA: escríbeme y lo armamos juntos.",
+  "hashtags": [
+    "#ViajarSíSePuede",
+    "#EuropaATuMedida",
+    "#ViajesEnFamilia",
+    "#PropósitosDeAño",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "WTF\nNo cumplir tus sueños",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/media/wtf-no-cumplir-tus-suenos-en-2027/pexels-16529985.jpg",
+      "fotoCredito": {
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "Grisha Besko",
+        "url": "https://www.pexels.com/photo/woman-in-red-fur-posing-in-front-of-paris-cityscape-16529985/"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 25.1
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "WTF\nEsperar a que sobre dinero",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/wtf-no-cumplir-tus-suenos-en-2027/pexels-31183877.jpg",
+        "ideaImagen": "Bancas vacías de un parque al atardecer con la Torre Eiffel al fondo",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Svitlana Shakalova",
+          "url": "https://www.pexels.com/photo/sunset-at-jardin-des-tuileries-in-paris-31183877/"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "París, en diciembre",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/682d3c60.jpg",
+        "ideaImagen": "Selfie real de Fátima con gorro blanco y la Torre Eiffel detrás en un día nublado",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "WTF\nDejarlo para después",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/wtf-no-cumplir-tus-suenos-en-2027/pexels-10853440.jpg",
+        "ideaImagen": "Torre Eiffel iluminada de noche sobre el horizonte de París, cielo despejado al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Maverick F",
+          "url": "https://www.pexels.com/photo/paris-las-vegas-tower-at-night-10853440/"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El plan, en la mano",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/85fa5471.jpg",
+        "ideaImagen": "Mano sosteniendo el plano del museo sobre un piso de mármol, en pleno recorrido",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "WTF\nRegresar sin otro viaje",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/48d3a086.jpg",
+        "ideaImagen": "Vista desde dentro de la pirámide de vidrio del Louvre hacia el cielo azul",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "2027\nEl año en que sí",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/wtf-no-cumplir-tus-suenos-en-2027/pexels-13518968.jpg",
+        "ideaImagen": "Mujer sola en un patio empedrado enorme frente a un palacio francés, cielo nublado",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Bingqian Li",
+          "url": "https://www.pexels.com/photo/a-person-standing-near-white-concrete-building-13518968/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
