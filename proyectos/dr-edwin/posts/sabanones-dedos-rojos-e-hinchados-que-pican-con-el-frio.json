@@ -29,8 +29,9 @@
         "url": "https://www.pexels.com/photo/showing-woolen-knitted-mittens-19522590/"
       },
       "overrides": {
-        "fotoX": 50,
-        "fotoY": 100
+        "fotoX": 88,
+        "fotoY": 69,
+        "fotoZoom": 1
       }
     },
     {
