@@ -47,6 +47,22 @@
     },
     {
       "tipo": "contenido",
+      "titulo": "**Cómo se ve**\n*y qué se siente*",
+      "bajada": "Pican más al pasar del frío al calor.",
+      "cuerpo": "Manchas rojas o moradas e hinchadas, en varios dedos a la vez. Pican y arden, sobre todo al entrar a un lugar caliente. A veces duelen o se sienten dormidos. En los casos más marcados la piel se ampolla. Suelen durar de una a tres semanas.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/dr-edwin/media/sabanones-dedos-rojos-e-hinchados-que-pican-con-el-frio/sabanones-pie.jpg",
+        "ideaImagen": "Pie con sabañones: dedos rojos e hinchados.",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "fuente": "Mayo Clinic"
+    },
+    {
+      "tipo": "contenido",
       "titulo": "*El error más común:*\n**calentar de golpe**",
       "bajada": "El cambio brusco inflama más y hace que pique más.",
       "cuerpo": "Aquí no hace falta nieve: el aire seco y las mañanas frías de la temporada bastan. Y lo que más empeora el cuadro es calentar rápido los dedos: agua caliente, calentón, manos pegadas al radiador. Mejor entrar en calor despacio, con ropa seca y temperatura ambiente.",
@@ -63,22 +79,6 @@
         }
       },
       "fuente": "AAD"
-    },
-    {
-      "tipo": "contenido",
-      "titulo": "**Cómo se ve**\n*y qué se siente*",
-      "bajada": "Pican más al pasar del frío al calor.",
-      "cuerpo": "Manchas rojas o moradas e hinchadas, en varios dedos a la vez. Pican y arden, sobre todo al entrar a un lugar caliente. A veces duelen o se sienten dormidos. En los casos más marcados la piel se ampolla. Suelen durar de una a tres semanas.",
-      "visual": {
-        "clase": "foto",
-        "src": "/proyectos/dr-edwin/media/sabanones-dedos-rojos-e-hinchados-que-pican-con-el-frio/sabanones-pie.jpg",
-        "ideaImagen": "Pie con sabañones: dedos rojos e hinchados.",
-        "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
-        }
-      },
-      "fuente": "Mayo Clinic"
     },
     {
       "tipo": "lista",
