@@ -39,16 +39,8 @@
       "titulo": "Allá ya es mediodía",
       "cuerpo": "Europa va ocho o nueve horas adelante. Cuando algo se mueve en tu viaje, en México es de madrugada. Y ahí es donde casi nadie contesta.",
       "visual": {
-        "clase": "foto",
-        "src": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-41580331.jpg",
-        "ideaImagen": "Avión estacionado en la pista de un aeropuerto europeo durante la noche",
-        "credito": {
-          "fuente": "Pexels",
-          "licencia": "Pexels License",
-          "licenciaUrl": "https://www.pexels.com/license/",
-          "autor": "Melih Efe  korkmaz",
-          "url": "https://www.pexels.com/photo/airplane-preparation-on-rainy-night-tarmac-41580331/"
-        }
+        "clase": "icono",
+        "tam": 260
       },
       "estilo": "texto",
       "overrides": {
