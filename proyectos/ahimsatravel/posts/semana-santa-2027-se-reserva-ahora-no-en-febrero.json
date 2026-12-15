@@ -20,18 +20,18 @@
       "tipo": "portada",
       "titulo": "Semana Santa 2027\nse reserva hoy",
       "pregunta": "",
-      "foto": "/proyectos/ahimsatravel/media/semana-santa-2027-se-reserva-ahora-no-en-febrero/pexels-17726857.jpg",
+      "foto": "/proyectos/ahimsatravel/media/semana-santa-2027-se-reserva-ahora-no-en-febrero/pexels-27569513.jpg",
       "fotoCredito": {
         "fuente": "Pexels",
         "licencia": "Pexels License",
         "licenciaUrl": "https://www.pexels.com/license/",
-        "autor": "hadi ahmadi",
-        "url": "https://www.pexels.com/photo/a-woman-in-a-bikini-top-holding-a-cup-of-coffee-17726857/"
+        "autor": "Pedro Dias",
+        "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-window-sill-looking-out-at-palm-trees-27569513/"
       },
       "estilo": "frase",
       "overrides": {
         "fotoX": 50,
-        "fotoY": 25.1
+        "fotoY": 100
       }
     },
     {
