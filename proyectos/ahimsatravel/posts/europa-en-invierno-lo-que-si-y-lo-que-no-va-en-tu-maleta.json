@@ -70,11 +70,14 @@
       "cuerpo": "En Europa continental la clavija es redonda y en Reino Unido es otra. Lleva un adaptador con varias salidas USB: con frío el celular se descarga mucho más rápido.",
       "visual": {
         "clase": "foto",
-        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/438c7360.jpg",
+        "src": "/proyectos/ahimsatravel/media/europa-en-invierno-lo-que-si-y-lo-que-no-va-en-tu-maleta/pexels-3921632.jpg",
         "ideaImagen": "Adaptador de corriente europeo conectado a la pared de un cuarto de hotel, junto al cable del celular",
         "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "ready made",
+          "url": "https://www.pexels.com/photo/photo-of-adopter-near-cord-3921632/"
         }
       },
       "estilo": "texto"
