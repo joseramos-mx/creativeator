@@ -27,7 +27,7 @@
       },
       "estilo": "frase",
       "overrides": {
-        "fotoX": 50,
+        "fotoX": 0,
         "fotoY": 0,
         "fotoZoom": 1.05
       }
