@@ -20,15 +20,15 @@
       "tipo": "portada",
       "titulo": "Semana Santa 2027\nse reserva hoy",
       "pregunta": "",
-      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/f70cfa7b.jpg",
+      "foto": "/proyectos/ahimsatravel/fotos/colombia/cartagena/0138790d.jpg",
       "fotoCredito": {
         "fuente": "Proporcionada por la cuenta",
         "licencia": "Uso autorizado por la cuenta"
       },
       "estilo": "frase",
       "overrides": {
-        "fotoX": 50,
-        "fotoY": 75
+        "fotoX": 73.3,
+        "fotoY": 50
       }
     },
     {
