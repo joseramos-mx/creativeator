@@ -20,15 +20,18 @@
       "tipo": "portada",
       "titulo": "Semana Santa 2027\nse reserva hoy",
       "pregunta": "",
-      "foto": "/proyectos/ahimsatravel/fotos/colombia/cartagena/1629a326.jpg",
+      "foto": "/proyectos/ahimsatravel/media/semana-santa-2027-se-reserva-ahora-no-en-febrero/pexels-29179314.jpg",
       "fotoCredito": {
-        "fuente": "Proporcionada por la cuenta",
-        "licencia": "Uso autorizado por la cuenta"
+        "fuente": "Pexels",
+        "licencia": "Pexels License",
+        "licenciaUrl": "https://www.pexels.com/license/",
+        "autor": "el jusuf",
+        "url": "https://www.pexels.com/photo/stylish-woman-on-bali-beachfront-in-summer-29179314/"
       },
       "estilo": "frase",
       "overrides": {
-        "fotoX": 3.1,
-        "fotoY": 50
+        "fotoX": 50,
+        "fotoY": 25.1
       }
     },
     {
