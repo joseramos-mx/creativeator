@@ -50,7 +50,11 @@
           "url": "https://www.pexels.com/photo/airplane-preparation-on-rainy-night-tarmac-41580331/"
         }
       },
-      "estilo": "texto"
+      "estilo": "texto",
+      "overrides": {
+        "fotoX": 41,
+        "fotoY": 100
+      }
     },
     {
       "tipo": "contenido",
