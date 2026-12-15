@@ -62,7 +62,11 @@
           "url": "https://www.pexels.com/photo/buildings-near-tree-under-clear-blue-sky-1595081/"
         }
       },
-      "estilo": "texto"
+      "estilo": "texto",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 95
+      }
     },
     {
       "tipo": "contenido",
