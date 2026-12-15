@@ -41,11 +41,14 @@
       "cuerpo": "Del 21 al 28 de marzo vuela medio México al mismo tiempo. Las tarifas bajas se acaban primero y lo que queda sube semana con semana.",
       "visual": {
         "clase": "foto",
-        "src": "/proyectos/ahimsatravel/fotos/belgica/bruselas/dbf9fdbc.jpg",
+        "src": "/proyectos/ahimsatravel/media/semana-santa-2027-se-reserva-ahora-no-en-febrero/pexels-21572333.jpg",
         "ideaImagen": "Avión estacionado en la pista de un aeropuerto europeo de noche, escena real de viaje",
         "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Rubem Mota",
+          "url": "https://www.pexels.com/photo/airplane-parked-at-airport-21572333/"
         }
       },
       "estilo": "texto"
