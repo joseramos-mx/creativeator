@@ -31,7 +31,8 @@
       "estilo": "frase",
       "overrides": {
         "fotoX": 50,
-        "fotoY": 100
+        "fotoY": 49,
+        "fotoZoom": 1.25
       }
     },
     {
