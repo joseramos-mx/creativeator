@@ -21,7 +21,9 @@
     "Disney",
     "Universal"
   ],
-  "iconosRecientes": [],
+  "iconosRecientes": [
+    "alarm-clock-with-christmas-bauble"
+  ],
   "diseno": {
     "fondo": "#F7F3EC",
     "tinta": "#0F5C63",
