@@ -68,7 +68,11 @@
           "url": "https://www.pexels.com/photo/close-up-of-the-exterior-of-a-large-cruise-ship-12260932/"
         }
       },
-      "estilo": "texto"
+      "estilo": "texto",
+      "overrides": {
+        "fotoX": 66,
+        "fotoY": 58
+      }
     },
     {
       "tipo": "contenido",
