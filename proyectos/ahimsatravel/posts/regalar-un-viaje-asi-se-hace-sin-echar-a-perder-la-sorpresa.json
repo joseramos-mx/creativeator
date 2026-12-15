@@ -52,11 +52,14 @@
       "cuerpo": "No tienes que cubrir el viaje completo en diciembre. Se aparta con un anticipo y el resto se liquida en pagos antes de la fecha de salida.",
       "visual": {
         "clase": "foto",
-        "src": "/proyectos/ahimsatravel/fotos/belgica/brujas/0e039181.jpg",
+        "src": "/proyectos/ahimsatravel/media/regalar-un-viaje-asi-se-hace-sin-echar-a-perder-la-sorpresa/pexels-36081471.jpg",
         "ideaImagen": "Castillo junto a un canal rodeado de árboles otoñales en Brujas, con el cielo despejado al centro.",
         "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Ludovic Delot",
+          "url": "https://www.pexels.com/photo/scenic-view-of-castle-by-lake-in-bruges-36081471/"
         }
       },
       "estilo": "texto"
