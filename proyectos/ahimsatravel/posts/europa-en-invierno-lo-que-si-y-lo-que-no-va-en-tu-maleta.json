@@ -20,15 +20,15 @@
       "tipo": "portada",
       "titulo": "Europa en invierno\nLa mitad sobra",
       "pregunta": "",
-      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/85fa5471.jpg",
+      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/e996c4a1.jpg",
       "fotoCredito": {
         "fuente": "Proporcionada por la cuenta",
         "licencia": "Uso autorizado por la cuenta"
       },
       "estilo": "frase",
       "overrides": {
-        "fotoX": 50,
-        "fotoY": 75
+        "fotoX": 100,
+        "fotoY": 50
       }
     },
     {
