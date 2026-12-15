@@ -66,24 +66,6 @@
     },
     {
       "tipo": "contenido",
-      "titulo": "Una calle que no conoces",
-      "cuerpo": "",
-      "visual": {
-        "clase": "foto",
-        "src": "/proyectos/ahimsatravel/media/4-07-am-una-clienta-me-escribe-desde-europa/pexels-16588222.jpg",
-        "ideaImagen": "Callejón empedrado vacío entre edificios de piedra en un casco antiguo europeo",
-        "credito": {
-          "fuente": "Pexels",
-          "licencia": "Pexels License",
-          "licenciaUrl": "https://www.pexels.com/license/",
-          "autor": "Anastasiia Bushueva",
-          "url": "https://www.pexels.com/photo/empty-paved-street-in-an-old-town-part-of-a-city-16588222/"
-        }
-      },
-      "estilo": "imagen"
-    },
-    {
-      "tipo": "contenido",
       "titulo": "Lo que ella no tuvo que hacer",
       "cuerpo": "Traducir sola, discutir con un call center, pagar de más por resolver rápido ni perder un día de su viaje averiguando a quién llamar.",
       "visual": {
