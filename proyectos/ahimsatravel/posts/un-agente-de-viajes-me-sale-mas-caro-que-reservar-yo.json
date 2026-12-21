@@ -1,0 +1,135 @@
+{
+  "slug": "un-agente-de-viajes-me-sale-mas-caro-que-reservar-yo",
+  "tema": "¿Un agente de viajes me sale más caro que reservar yo?",
+  "creado": "2026-12-21",
+  "estado": "borrador",
+  "paleta": "niebla",
+  "copy": "\"¿No me sale más caro contratarte que reservar yo?\" Va la verdad.\n\nCotizo sobre las mismas tarifas que ves en línea: no inflo hoteles ni vuelos. Lo que pagas es el tiempo de alguien que ya conoce Europa y arma el viaje para TU familia.\n\nQué incluye: itinerario a la medida (días por ciudad, trenes, ritmo real), reservas coordinadas para que nada se empalme, tips por ciudad —dónde sí vale la entrada y dónde no— y acompañamiento antes, durante y después.\n\nY también lo que no: si vas tres días a una ciudad que ya conoces, con vuelo directo y hotel de siempre, resérvalo tú. No todo viaje necesita agente.\n\nViví en Francia con una beca de la SEP y recorrí Europa de mochilera; por eso sé dónde se va el dinero de verdad. Y cuando a un cliente se le cae un tren a las 3 de la mañana, contesto.\n\nLos viajes salen desde [PRECIO] por persona, sujeto a disponibilidad. Escríbeme por WhatsApp (enlace en la bio) y lo cotizamos juntos ✈️\n\n#ViajarAEuropa #EuropaAMedida #AgenteDeViajes #ViajesEnFamilia #EuropaDesdeCDMX",
+  "pilar": "Lo que cuesta de verdad",
+  "objetivo": "agendar",
+  "nota": "Formato B, carrusel de tips. Responde la duda que más le hacen a Fátima: qué incluye su trabajo (itinerario a la medida, reservas coordinadas, tips por ciudad, acompañamiento a cualquier hora) frente a armarlo solo en internet, y en qué casos reservar por tu cuenta sí conviene. Honesto, sin prometer el precio más barato. CTA: escríbeme por WhatsApp para cotizar.",
+  "hashtags": [
+    "#ViajarAEuropa",
+    "#EuropaAMedida",
+    "#AgenteDeViajes",
+    "#ViajesEnFamilia",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Lo que nadie te dice\nde contratar agente",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/85fa5471.jpg",
+      "fotoCredito": {
+        "fuente": "Proporcionada por la cuenta",
+        "licencia": "Uso autorizado por la cuenta"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "No pagas el hotel más caro",
+      "cuerpo": "Cotizo sobre las mismas tarifas que ves en línea. Lo que cambia es que alguien compara, descarta lo que no sirve y te explica por qué.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/un-agente-de-viajes-me-sale-mas-caro-que-reservar-yo/pexels-16588222.jpg",
+        "ideaImagen": "Calle empedrada y vacía del casco antiguo entre edificios de piedra, con el centro despejado",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Anastasiia Bushueva",
+          "url": "https://www.pexels.com/photo/empty-paved-street-in-an-old-town-part-of-a-city-16588222/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El itinerario es el trabajo",
+      "cuerpo": "Dónde sí vale la pena pagar entrada y dónde no, cuántos días por ciudad, qué museo reservar con meses. Eso no te lo da un buscador.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/84e49fbe.jpg",
+        "ideaImagen": "Interior del Louvre con grandes pinturas clásicas sobre pared roja y dos visitantes observando",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "fuente": "Museo del Louvre",
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "París, un martes cualquiera",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/e7e1cd45.jpg",
+        "ideaImagen": "Selfie de Fátima en un puente sobre el Sena con los edificios de París detrás",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuando algo se cae a las 3 am",
+      "cuerpo": "Tren cancelado, hotel que no encuentra tu reserva, vuelo movido. Mis clientes me escriben de madrugada desde Europa y yo contesto. Eso es lo que estás pagando.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/un-agente-de-viajes-me-sale-mas-caro-que-reservar-yo/pexels-20347994.jpg",
+        "ideaImagen": "Bancas de parque al atardecer con la Torre Eiffel al fondo, escena tranquila y centro despejado",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Soph O.",
+          "url": "https://www.pexels.com/photo/empty-trees-by-the-pavement-in-paris-20347994/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Cuándo no me necesitas",
+      "cuerpo": "Si vas tres días a una sola ciudad que ya conoces, con vuelo directo y hotel repetido, resérvalo tú. Te lo digo sin problema.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/saint-malo/5a5587fb.jpg",
+        "ideaImagen": "Vitrina de panadería con pasteles y un cartel de precios escrito a mano",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "No pagas de más\npagas por criterio",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/un-agente-de-viajes-me-sale-mas-caro-que-reservar-yo/pexels-38188131.jpg",
+        "ideaImagen": "Torre Eiffel iluminada de noche sobre el horizonte de París, cielo despejado al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Shlok Rana",
+          "url": "https://www.pexels.com/photo/aerial-view-of-paris-at-twilight-from-eiffel-tower-38188131/"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
