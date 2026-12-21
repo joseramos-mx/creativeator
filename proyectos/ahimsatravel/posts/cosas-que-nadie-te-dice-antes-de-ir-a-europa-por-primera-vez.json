@@ -100,14 +100,11 @@
       "cuerpo": "",
       "visual": {
         "clase": "foto",
-        "src": "/proyectos/ahimsatravel/media/cosas-que-nadie-te-dice-antes-de-ir-a-europa-por-primera-vez/pexels-19917985.jpg",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/3f657d7a.jpg",
         "ideaImagen": "Torre Eiffel iluminada de noche sobre el horizonte de París",
         "credito": {
-          "fuente": "Pexels",
-          "licencia": "Pexels License",
-          "licenciaUrl": "https://www.pexels.com/license/",
-          "autor": "Khaled___ Ameur",
-          "url": "https://www.pexels.com/photo/view-of-paris-at-night-19917985/"
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
         }
       },
       "estilo": "frase"
