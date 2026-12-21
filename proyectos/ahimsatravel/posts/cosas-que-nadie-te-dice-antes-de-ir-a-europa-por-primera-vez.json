@@ -1,0 +1,113 @@
+{
+  "slug": "cosas-que-nadie-te-dice-antes-de-ir-a-europa-por-primera-vez",
+  "tema": "Cosas que nadie te dice antes de ir a Europa por primera vez",
+  "creado": "2026-12-18",
+  "estado": "borrador",
+  "paleta": "niebla",
+  "copy": "Nadie te avisa que en Europa el baño se paga. ✈️\n\nTrae monedas sueltas: en estaciones y centros comerciales se entra por torniquete y muchas veces no hay tarjeta.\nEn Francia, el agua de la llave es gratis en el restaurante: se pide como une carafe d'eau. Si pides \"agua\", llega botella y se cobra.\nLos domingos cierra casi todo: deja ese día para parque, caminar o museo, no para compras.\nEn varios trenes regionales el boleto se valida en el andén antes de subir; sin ese sello hay multa.\nY el mapa engaña: dos ciudades que se ven pegaditas pueden ser medio día de camino. Por eso un itinerario bien armado te ahorra días completos.\n\nYo lo aprendí viviendo en Francia con la beca de la SEP, y casi todo lo supe a la mala.\n\nMándaselo a con quien vas a ir: mejor que los dos lo sepan antes de llegar 💬\n\n#ViajarAEuropa #PrimeraVezEnEuropa #TipsDeViaje #ViajerosMexicanos #EuropaDesdeCDMX",
+  "pilar": "Europa con criterio",
+  "objetivo": "compartir",
+  "nota": "Formato B, carrusel de tips. Lo que de verdad sorprende la primera vez, desde la experiencia de Fátima viviendo en Francia: el baño se paga, el agua en el restaurante se pide de la llave, los domingos cierra casi todo, el tren se valida antes de subir y las distancias entre ciudades engañan en el mapa. Tono práctico, sin burlarse de nadie. CTA: mándaselo a con quien vas a ir.",
+  "hashtags": [
+    "#ViajarAEuropa",
+    "#PrimeraVezEnEuropa",
+    "#TipsDeViaje",
+    "#ViajerosMexicanos",
+    "#EuropaDesdeCDMX"
+  ],
+  "slides": [
+    {
+      "tipo": "portada",
+      "titulo": "Lo que nadie te dice\nde Europa",
+      "pregunta": "",
+      "foto": "/proyectos/ahimsatravel/fotos/francia/paris/f70cfa7b.jpg",
+      "fotoCredito": {
+        "fuente": "Proporcionada por la cuenta",
+        "licencia": "Uso autorizado por la cuenta"
+      },
+      "estilo": "frase",
+      "overrides": {
+        "fotoX": 50,
+        "fotoY": 75
+      }
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El baño se paga",
+      "cuerpo": "En estaciones, centros comerciales y plazas cuesta unas monedas y casi siempre se entra por torniquete. Trae cambio suelto: muchos no aceptan tarjeta.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/rennes/739bf501.jpg",
+        "ideaImagen": "Calle peatonal europea con gente caminando entre edificios antiguos, un día cualquiera",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El agua se pide de la llave",
+      "cuerpo": "En Francia pides une carafe d'eau y llega gratis a la mesa. Si solo dices agua, te traen botella y te la cobran aparte.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/rennes/16f3df53.jpg",
+        "ideaImagen": "Fachada de un bistró de piedra en una esquina, con su toldo y sus mesas",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Domingo: casi todo cerrado",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/saint-malo/f50c193a.jpg",
+        "ideaImagen": "Callejón empedrado vacío entre edificios de piedra en el casco antiguo",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "imagen"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "El tren se valida antes de subir",
+      "cuerpo": "En varios trenes regionales hay que sellar el boleto en la maquinita del andén antes de abordar. Sin ese sello, el revisor puede cobrarte multa.",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/media/cosas-que-nadie-te-dice-antes-de-ir-a-europa-por-primera-vez/pexels-37679943.jpg",
+        "ideaImagen": "Andén de una estación de tren regional en Europa con pasajeros esperando y el piso despejado al centro",
+        "credito": {
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Afitab",
+          "url": "https://www.pexels.com/photo/busy-urban-train-station-with-passengers-37679943/"
+        }
+      },
+      "estilo": "texto"
+    },
+    {
+      "tipo": "contenido",
+      "titulo": "Europa no es difícil\nEs distinta",
+      "cuerpo": "",
+      "visual": {
+        "clase": "foto",
+        "src": "/proyectos/ahimsatravel/fotos/francia/paris/3f657d7a.jpg",
+        "ideaImagen": "Torre Eiffel iluminada de noche sobre el horizonte de París",
+        "credito": {
+          "fuente": "Proporcionada por la cuenta",
+          "licencia": "Uso autorizado por la cuenta"
+        }
+      },
+      "estilo": "frase"
+    }
+  ]
+}
