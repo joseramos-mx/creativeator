@@ -102,21 +102,6 @@
         }
       },
       "estilo": "frase"
-    },
-    {
-      "tipo": "contenido",
-      "titulo": "Feliz Navidad\nQue el próximo tenga vuelo",
-      "cuerpo": "",
-      "visual": {
-        "clase": "foto",
-        "src": "/proyectos/ahimsatravel/fotos/italia/florencia/5246124b.jpg",
-        "ideaImagen": "Vista panorámica de los techos de Florencia con una torre medieval y el Duomo al fondo, cielo abierto arriba",
-        "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
-        }
-      },
-      "estilo": "frase"
     }
   ]
 }

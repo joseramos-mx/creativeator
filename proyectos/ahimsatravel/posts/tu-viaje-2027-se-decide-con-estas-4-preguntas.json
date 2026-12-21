@@ -84,24 +84,6 @@
     },
     {
       "tipo": "contenido",
-      "titulo": "París, al atardecer",
-      "cuerpo": "",
-      "visual": {
-        "clase": "foto",
-        "src": "/proyectos/ahimsatravel/media/tu-viaje-2027-se-decide-con-estas-4-preguntas/pexels-21358466.jpg",
-        "ideaImagen": "Mujer con abrigo y gorro frente a la Torre Eiffel al atardecer, momento real de viaje",
-        "credito": {
-          "fuente": "Pexels",
-          "licencia": "Pexels License",
-          "licenciaUrl": "https://www.pexels.com/license/",
-          "autor": "amine photographe",
-          "url": "https://www.pexels.com/photo/woman-in-trench-standing-near-eiffel-tower-21358466/"
-        }
-      },
-      "estilo": "imagen"
-    },
-    {
-      "tipo": "contenido",
       "titulo": "Responde las cuatro\ny ya empezaste",
       "cuerpo": "",
       "visual": {

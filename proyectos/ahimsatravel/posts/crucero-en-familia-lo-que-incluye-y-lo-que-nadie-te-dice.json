@@ -4,7 +4,7 @@
   "creado": "2026-12-30",
   "estado": "borrador",
   "paleta": "ambar",
-  "copy": "El crucero no sale caro: sale caro lo que no preguntaste.\n\nEn la tarifa casi siempre vienen cabina, comidas de los restaurantes principales, shows, albercas y club de niños. Lo que se paga aparte: propinas que la naviera carga por persona y por noche, bebidas, wifi, restaurantes de especialidad y las excursiones en puerto.\nLas cabinas que duermen a cuatro son las primeras en agotarse, así que esas se apartan con meses de anticipación.\nY en varios puertos puedes bajar por tu cuenta y caminar el centro sin pagar excursión: ahí es donde te armo la ruta.\nSalidas desde [PRECIO] por persona, sujeto a disponibilidad.\n\nMis clientes me han escrito de madrugada desde el otro lado del mundo y contesto: eso no viene en ningún folleto.\n\nEscríbeme por WhatsApp y agendamos una videollamada para cotizar tu crucero en familia 🧳💬\n\n#CruceroEnFamilia #ViajarEnFamilia #VacacionesEnFamilia #AhimsaTravel #CruceroEnFamiliaCDMX",
+  "copy": "El crucero no sale caro: sale caro lo que no preguntaste.\n\nEn la tarifa casi siempre vienen cabina, comidas de los restaurantes principales, shows, albercas y club de niños. Lo que se paga aparte: propinas que la naviera carga por persona y por noche, bebidas, wifi, restaurantes de especialidad y las excursiones en puerto.\nLas cabinas que duermen a cuatro son las primeras en agotarse, así que esas se apartan con meses de anticipación.\nY no siempre hace falta pagar excursión: en muchos puertos el centro queda a unos pasos del barco y lo puedes caminar por tu cuenta. Yo te digo en cuáles conviene y en cuáles no.\nSalidas desde [PRECIO] por persona, sujeto a disponibilidad.\n\nMis clientes me han escrito de madrugada desde el otro lado del mundo y contesto: eso no viene en ningún folleto.\n\nEscríbeme por WhatsApp y agendamos una videollamada para cotizar tu crucero en familia 🧳💬\n\n#CruceroEnFamilia #ViajarEnFamilia #VacacionesEnFamilia #AhimsaTravel #CruceroEnFamiliaCDMX",
   "pilar": "Celebraciones y familias",
   "objetivo": "agendar",
   "nota": "Formato B, carrusel de tips. Qué incluye la tarifa, propinas, excursiones, bebidas, cabina para 4. Precios \"desde\" como [PRECIO] hasta que Fátima confirme. CTA: cotiza tu crucero por WhatsApp.",
@@ -94,8 +94,8 @@
     },
     {
       "tipo": "contenido",
-      "titulo": "El puerto, por tu cuenta",
-      "cuerpo": "",
+      "titulo": "Excursiones: no siempre hay que pagarlas",
+      "cuerpo": "En muchos puertos el centro queda a unos pasos del barco. Bajas, caminas a tu ritmo y regresas a tiempo sin comprar la excursión de la naviera. Yo te digo en cuáles conviene y en cuáles no.",
       "visual": {
         "clase": "foto",
         "src": "/proyectos/ahimsatravel/media/crucero-en-familia-lo-que-incluye-y-lo-que-nadie-te-dice/pexels-27419760.jpg",
@@ -108,7 +108,7 @@
           "url": "https://www.pexels.com/photo/a-cobblestone-street-with-a-sign-on-it-27419760/"
         }
       },
-      "estilo": "imagen"
+      "estilo": "texto"
     },
     {
       "tipo": "contenido",
