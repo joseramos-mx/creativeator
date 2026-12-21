@@ -100,11 +100,14 @@
       "cuerpo": "",
       "visual": {
         "clase": "foto",
-        "src": "/proyectos/ahimsatravel/fotos/francia/paris/3f657d7a.jpg",
+        "src": "/proyectos/ahimsatravel/media/cosas-que-nadie-te-dice-antes-de-ir-a-europa-por-primera-vez/pexels-32534995.jpg",
         "ideaImagen": "Torre Eiffel iluminada de noche sobre el horizonte de París",
         "credito": {
-          "fuente": "Proporcionada por la cuenta",
-          "licencia": "Uso autorizado por la cuenta"
+          "fuente": "Pexels",
+          "licencia": "Pexels License",
+          "licenciaUrl": "https://www.pexels.com/license/",
+          "autor": "Arsonela K",
+          "url": "https://www.pexels.com/photo/vibrant-evening-scene-in-montmartre-paris-32534995/"
         }
       },
       "estilo": "frase"
