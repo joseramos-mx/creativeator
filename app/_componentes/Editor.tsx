@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { BotonExportar } from './BotonExportar';
+import { BotonExportar, DescargarSlide } from './BotonExportar';
 import { ColoresDelPost } from './ColoresDelPost';
 import { olvidarManifiesto } from './BuscadorIconos';
 import { generarYGuardar } from './generarIcono';
@@ -336,6 +336,7 @@ export function Editor({
                   {subiendo === i ? ' · subiendo…' : ''}
                   {soltando === i ? ' · suelta aquí' : ''}
                 </span>
+                <DescargarSlide slug={post.slug} posicion={i + 1} guardando={guardado === 'guardando'} />
 
                 <div
                   className="marco__lienzo"

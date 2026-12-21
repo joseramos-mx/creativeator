@@ -1920,3 +1920,33 @@ select:focus {
   outline: 2px solid #fff;
   outline-offset: 1px;
 }
+
+/* ── descargar un slide suelto (editor) ── */
+.descargar-slide {
+  position: absolute;
+  z-index: 70;
+  top: 6px;
+  right: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+
+.marco:hover .descargar-slide,
+.descargar-slide:focus-within,
+.descargar-slide[data-trabajando],
+.descargar-slide:has(.descargar-slide__error) {
+  opacity: 1;
+}
+
+.descargar-slide__error {
+  max-width: 220px;
+  padding: 3px 8px;
+  border-radius: 7px;
+  background: rgba(120, 20, 20, 0.85);
+  color: #fff;
+  font-size: 11px;
+}
